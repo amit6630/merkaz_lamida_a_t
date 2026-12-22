@@ -4354,7 +4354,7 @@
               }
             }
           },
-          "_customHTML": "<section data-bs-version=\"5.1\" class=\"ma-articles\" group=\"Custom\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"12\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"12\" step=\"1\" value=\"6\">\n    <header>Content</header>\n    <input type=\"range\" inline title=\"Articles\" name=\"cards\" min=\"1\" max=\"6\" step=\"1\" value=\"4\">\n    <input type=\"checkbox\" title=\"Button\" name=\"showButton\">\n    <header>Colors</header>\n    <input type=\"color\" title=\"Main\" name=\"mainColor\" value=\"#5e4b30\">\n    <input type=\"color\" title=\"Text\" name=\"textColor\" value=\"#3a341c\">\n    <input type=\"color\" title=\"Background\" name=\"bgColor\" value=\"#f8f4ee\">\n  </mbr-parameters>\n  <div class=\"container\">\n    <div class=\"ma-head\">\n      <span class=\"ma-kicker mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-kicker\">מרכז למידה מא-ת</span>\n      <h1 class=\"ma-title mbr-fonts-style\" mbr-theme-style=\"display-2\" mbr-text data-app-selector=\".ma-title\"><strong>מאמרים להורים</strong></h1>\n      <p class=\"ma-sub mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-sub\">כל מה שכדאי לדעת על מעברים בין מסגרות, קריאה, שפה וחשבון. הסברים ברורים וטיפים שאפשר ליישם כבר היום.</p>\n    </div>\n    <div class=\"ma-grid\" role=\"region\" aria-label=\"רשימת המאמרים\" tabindex=\"0\">\n      <article class=\"ma-card\">\n        <a class=\"ma-card-img\" href=\"article-math-difficulties.html\"><img src=\"@PROJECT_PATH@/assets/images/gallery-06.jpg\" alt=\"ילדים לומדים עם מורה בשיעור מתמטיקה ושפה בקבוצה קטנה\" loading=\"lazy\"></a>\n        <div class=\"ma-card-body\">\n          <span class=\"ma-tag\" mbr-text data-app-selector=\".ma-tag\">חשבון ומתמטיקה</span>\n          <h2 class=\"ma-card-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-card-title\"><a href=\"article-math-difficulties.html\">קשיים בחשבון בכיתות ב'-ד'</a></h2>\n          <p class=\"ma-card-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-card-text\">הסימנים המוקדמים לקושי בחשבון, מתי כדאי לבדוק, ו-8 דרכים פשוטות לחזק את הילד בבית.</p>\n          <a class=\"ma-more mbr-fonts-style\" mbr-theme-style=\"display-7\" href=\"article-math-difficulties.html\" mbr-text data-app-selector=\".ma-more\">לקריאת המאמר &larr;</a>\n        </div>\n      </article>\n      <article class=\"ma-card\" mbr-if=\"cards >\n        <a class=\"ma-card-img\" href=\"article-first-grade.html\"><img src=\"@PROJECT_PATH@/assets/images/service-first-grade.jpg\" alt=\"ילדה מתרגלת כתיבת אותיות בחוברת הכנה לכיתה א'\" loading=\"lazy\"></a>\n        <div class=\"ma-card-body\">\n          <span class=\"ma-tag\" mbr-text data-app-selector=\".ma-tag\">הכנה לכיתה א'</span>\n          <h2 class=\"ma-card-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-card-title\"><a href=\"article-first-grade.html\">המעבר מגן חובה לכיתה א'</a></h2>\n          <p class=\"ma-card-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-card-text\">מה זה בעצם מוכנות לכיתה א', אילו סימנים כדאי לזהות, ואיך מכינים את הילד בבית ובמרכז הלמידה.</p>\n          <a class=\"ma-more mbr-fonts-style\" mbr-theme-style=\"display-7\" href=\"article-first-grade.html\" mbr-text data-app-selector=\".ma-more\">לקריאת המאמר &larr;</a>\n        </div>\n      </article>\n      <article class=\"ma-card\" mbr-if=\"cards >\n        <a class=\"ma-card-img\" href=\"article-middle-school.html\"><img src=\"@PROJECT_PATH@/assets/images/service-math-language.jpg\" alt=\"תלמידים לומדים מתמטיקה ושפה בקבוצה קטנה במרכז למידה בבאר שבע\" loading=\"lazy\"></a>\n        <div class=\"ma-card-body\">\n          <span class=\"ma-tag\" mbr-text data-app-selector=\".ma-tag\">מעבר לחטיבה</span>\n          <h2 class=\"ma-card-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-card-title\"><a href=\"article-middle-school.html\">המעבר מיסודי לחטיבת ביניים</a></h2>\n          <p class=\"ma-card-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-card-text\">מה משתנה בחטיבת הביניים, אילו מיומנויות כדאי לחזק כבר ביסודי, ואיך הורים יכולים לעזור.</p>\n          <a class=\"ma-more mbr-fonts-style\" mbr-theme-style=\"display-7\" href=\"article-middle-school.html\" mbr-text data-app-selector=\".ma-more\">לקריאת המאמר &larr;</a>\n        </div>\n      </article>\n      <article class=\"ma-card\" mbr-if=\"cards >\n        <a class=\"ma-card-img\" href=\"article-reading-fluency.html\"><img src=\"@PROJECT_PATH@/assets/images/service-reading-fluency.jpg\" alt=\"מורה מלמדת קריאה בקבוצה קטנה, דיוק ושטף בקריאה לכיתות א'-ג'\" loading=\"lazy\"></a>\n        <div class=\"ma-card-body\">\n          <span class=\"ma-tag\" mbr-text data-app-selector=\".ma-tag\">קריאה ולמידה</span>\n          <h2 class=\"ma-card-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-card-title\"><a href=\"article-reading-fluency.html\">דיוק ושטף בקריאה ואסטרטגיות למידה</a></h2>\n          <p class=\"ma-card-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-card-text\">מה ההבדל בין דיוק לשטף בקריאה, ואילו אסטרטגיות עוזרות לילדים להצליח בשפה ובחשבון.</p>\n          <a class=\"ma-more mbr-fonts-style\" mbr-theme-style=\"display-7\" href=\"article-reading-fluency.html\" mbr-text data-app-selector=\".ma-more\">לקריאת המאמר &larr;</a>\n        </div>\n      </article>\n      <article class=\"ma-card\" mbr-if=\"cards > 4\">\n        <a class=\"ma-card-img\" href=\"articles.html\"><img src=\"@PROJECT_PATH@/assets/images/kit-01.jpg\" alt=\"שלושה ילדים מחזיקים את ערכת ההכנה לכיתה א' אנחנו מוכנים!\" loading=\"lazy\"></a>\n        <div class=\"ma-card-body\">\n          <span class=\"ma-tag\" mbr-text data-app-selector=\".ma-tag\">נושא</span>\n          <h2 class=\"ma-card-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-card-title\"><a href=\"articles.html\">כותרת המאמר</a></h2>\n          <p class=\"ma-card-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-card-text\">תקציר קצר של המאמר.</p>\n          <a class=\"ma-more mbr-fonts-style\" mbr-theme-style=\"display-7\" href=\"articles.html\" mbr-text data-app-selector=\".ma-more\">לקריאת המאמר &larr;</a>\n        </div>\n      </article>\n      <article class=\"ma-card\" mbr-if=\"cards > 5\">\n        <a class=\"ma-card-img\" href=\"articles.html\"><img src=\"@PROJECT_PATH@/assets/images/kit-01.jpg\" alt=\"שלושה ילדים מחזיקים את ערכת ההכנה לכיתה א' אנחנו מוכנים!\" loading=\"lazy\"></a>\n        <div class=\"ma-card-body\">\n          <span class=\"ma-tag\" mbr-text data-app-selector=\".ma-tag\">נושא</span>\n          <h2 class=\"ma-card-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-card-title\"><a href=\"articles.html\">כותרת המאמר</a></h2>\n          <p class=\"ma-card-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-card-text\">תקציר קצר של המאמר.</p>\n          <a class=\"ma-more mbr-fonts-style\" mbr-theme-style=\"display-7\" href=\"articles.html\" mbr-text data-app-selector=\".ma-more\">לקריאת המאמר &larr;</a>\n        </div>\n      </article>\n    </div>\n    <div class=\"mbr-section-btn\" mbr-buttons mbr-theme-style=\"display-7\" mbr-if=\"showButton\" data-toolbar=\"-mbrBtnMove\"><a class=\"btn btn-primary\" href=\"articles.html\" data-app-placeholder=\"Type Text\">לכל המאמרים</a></div>\n  </div>\n</section>",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"ma-articles\" group=\"Custom\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"12\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"12\" step=\"1\" value=\"6\">\n    <header>Content</header>\n    <input type=\"range\" inline title=\"Articles\" name=\"cards\" min=\"1\" max=\"6\" step=\"1\" value=\"6\">\n    <input type=\"checkbox\" title=\"Button\" name=\"showButton\">\n    <header>Colors</header>\n    <input type=\"color\" title=\"Main\" name=\"mainColor\" value=\"#5e4b30\">\n    <input type=\"color\" title=\"Text\" name=\"textColor\" value=\"#3a341c\">\n    <input type=\"color\" title=\"Background\" name=\"bgColor\" value=\"#f8f4ee\">\n  </mbr-parameters>\n  <div class=\"container\">\n    <div class=\"ma-head\">\n      <span class=\"ma-kicker mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-kicker\">מרכז למידה מא-ת</span>\n      <h1 class=\"ma-title mbr-fonts-style\" mbr-theme-style=\"display-2\" mbr-text data-app-selector=\".ma-title\"><strong>מאמרים להורים</strong></h1>\n      <p class=\"ma-sub mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-sub\">כל מה שכדאי לדעת על מעברים בין מסגרות, קריאה, שפה וחשבון. הסברים ברורים וטיפים שאפשר ליישם כבר היום.</p>\n    </div>\n    <div class=\"ma-grid\" role=\"region\" aria-label=\"רשימת המאמרים\" tabindex=\"0\">\n      <article class=\"ma-card\">\n        <a class=\"ma-card-img\" href=\"article-homework-without-fights.html\"><img src=\"@PROJECT_PATH@/assets/images/gallery-14.jpg\" alt=\"ילד כותב בעיפרון בחוברת עבודה ליד שולחן\" loading=\"lazy\"></a>\n        <div class=\"ma-card-body\">\n          <span class=\"ma-tag\" mbr-text data-app-selector=\".ma-tag\">שיעורי בית</span>\n          <h2 class=\"ma-card-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-card-title\"><a href=\"article-homework-without-fights.html\">שיעורי בית בלי מלחמות</a></h2>\n          <p class=\"ma-card-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-card-text\">הרגלים, סביבה וחלוקה לזמנים שיעזרו לילד לעבוד לבד, ומתי הקושי הוא לימודי ולא עצלנות.</p>\n          <a class=\"ma-more mbr-fonts-style\" mbr-theme-style=\"display-7\" href=\"article-homework-without-fights.html\" mbr-text data-app-selector=\".ma-more\">לקריאת המאמר &larr;</a>\n        </div>\n      </article>\n      <article class=\"ma-card\" mbr-if=\"cards > 1\">\n        <a class=\"ma-card-img\" href=\"article-remedial-teaching-beer-sheva.html\"><img src=\"@PROJECT_PATH@/assets/images/gallery-11.jpg\" alt=\"ילדים כותבים על לוחות מחיקים בשיעור חיזוק קריאה\" loading=\"lazy\"></a>\n        <div class=\"ma-card-body\">\n          <span class=\"ma-tag\" mbr-text data-app-selector=\".ma-tag\">הוראה מתקנת</span>\n          <h2 class=\"ma-card-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-card-title\"><a href=\"article-remedial-teaching-beer-sheva.html\">הוראה מתקנת בבאר שבע</a></h2>\n          <p class=\"ma-card-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-card-text\">מה זו הוראה מתקנת, במה היא שונה משיעור פרטי ומאבחון, ומה לשאול לפני שבוחרים מורה.</p>\n          <a class=\"ma-more mbr-fonts-style\" mbr-theme-style=\"display-7\" href=\"article-remedial-teaching-beer-sheva.html\" mbr-text data-app-selector=\".ma-more\">לקריאת המאמר &larr;</a>\n        </div>\n      </article>\n      <article class=\"ma-card\" mbr-if=\"cards > 2\">\n        <a class=\"ma-card-img\" href=\"article-math-difficulties.html\"><img src=\"@PROJECT_PATH@/assets/images/gallery-06.jpg\" alt=\"ילדים לומדים עם מורה בשיעור מתמטיקה ושפה בקבוצה קטנה\" loading=\"lazy\"></a>\n        <div class=\"ma-card-body\">\n          <span class=\"ma-tag\" mbr-text data-app-selector=\".ma-tag\">חשבון ומתמטיקה</span>\n          <h2 class=\"ma-card-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-card-title\"><a href=\"article-math-difficulties.html\">קשיים בחשבון בכיתות ב'-ד'</a></h2>\n          <p class=\"ma-card-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-card-text\">הסימנים המוקדמים לקושי בחשבון, מתי כדאי לבדוק, ו-8 דרכים פשוטות לחזק את הילד בבית.</p>\n          <a class=\"ma-more mbr-fonts-style\" mbr-theme-style=\"display-7\" href=\"article-math-difficulties.html\" mbr-text data-app-selector=\".ma-more\">לקריאת המאמר &larr;</a>\n        </div>\n      </article>\n      <article class=\"ma-card\" mbr-if=\"cards > 3\">\n        <a class=\"ma-card-img\" href=\"article-first-grade.html\"><img src=\"@PROJECT_PATH@/assets/images/service-first-grade.jpg\" alt=\"ילדה מתרגלת כתיבת אותיות בחוברת הכנה לכיתה א'\" loading=\"lazy\"></a>\n        <div class=\"ma-card-body\">\n          <span class=\"ma-tag\" mbr-text data-app-selector=\".ma-tag\">הכנה לכיתה א'</span>\n          <h2 class=\"ma-card-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-card-title\"><a href=\"article-first-grade.html\">המעבר מגן חובה לכיתה א'</a></h2>\n          <p class=\"ma-card-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-card-text\">מה זה בעצם מוכנות לכיתה א', אילו סימנים כדאי לזהות, ואיך מכינים את הילד בבית ובמרכז הלמידה.</p>\n          <a class=\"ma-more mbr-fonts-style\" mbr-theme-style=\"display-7\" href=\"article-first-grade.html\" mbr-text data-app-selector=\".ma-more\">לקריאת המאמר &larr;</a>\n        </div>\n      </article>\n      <article class=\"ma-card\" mbr-if=\"cards > 4\">\n        <a class=\"ma-card-img\" href=\"article-middle-school.html\"><img src=\"@PROJECT_PATH@/assets/images/service-math-language.jpg\" alt=\"תלמידים לומדים מתמטיקה ושפה בקבוצה קטנה במרכז למידה בבאר שבע\" loading=\"lazy\"></a>\n        <div class=\"ma-card-body\">\n          <span class=\"ma-tag\" mbr-text data-app-selector=\".ma-tag\">מעבר לחטיבה</span>\n          <h2 class=\"ma-card-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-card-title\"><a href=\"article-middle-school.html\">המעבר מיסודי לחטיבת ביניים</a></h2>\n          <p class=\"ma-card-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-card-text\">מה משתנה בחטיבת הביניים, אילו מיומנויות כדאי לחזק כבר ביסודי, ואיך הורים יכולים לעזור.</p>\n          <a class=\"ma-more mbr-fonts-style\" mbr-theme-style=\"display-7\" href=\"article-middle-school.html\" mbr-text data-app-selector=\".ma-more\">לקריאת המאמר &larr;</a>\n        </div>\n      </article>\n      <article class=\"ma-card\" mbr-if=\"cards > 5\">\n        <a class=\"ma-card-img\" href=\"article-reading-fluency.html\"><img src=\"@PROJECT_PATH@/assets/images/service-reading-fluency.jpg\" alt=\"מורה מלמדת קריאה בקבוצה קטנה, דיוק ושטף בקריאה לכיתות א'-ג'\" loading=\"lazy\"></a>\n        <div class=\"ma-card-body\">\n          <span class=\"ma-tag\" mbr-text data-app-selector=\".ma-tag\">קריאה ולמידה</span>\n          <h2 class=\"ma-card-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-card-title\"><a href=\"article-reading-fluency.html\">דיוק ושטף בקריאה ואסטרטגיות למידה</a></h2>\n          <p class=\"ma-card-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-card-text\">מה ההבדל בין דיוק לשטף בקריאה, ואילו אסטרטגיות עוזרות לילדים להצליח בשפה ובחשבון.</p>\n          <a class=\"ma-more mbr-fonts-style\" mbr-theme-style=\"display-7\" href=\"article-reading-fluency.html\" mbr-text data-app-selector=\".ma-more\">לקריאת המאמר &larr;</a>\n        </div>\n      </article>\n    </div>\n    <div class=\"mbr-section-btn\" mbr-buttons mbr-theme-style=\"display-7\" mbr-if=\"showButton\" data-toolbar=\"-mbrBtnMove\"><a class=\"btn btn-primary\" href=\"articles.html\" data-app-placeholder=\"Type Text\">לכל המאמרים</a></div>\n  </div>\n</section>",
           "_anchor": "ma-articles-2a",
           "_isUserblock": true,
           "_cid": "vrlGFb0Ekj",
@@ -9410,6 +9410,1314 @@
           "_anchor": "ma-article-ye",
           "_isUserblock": true,
           "_cid": "veDG8cbPE9",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        },
+        {
+          "_name": "ma-footer",
+          "_sourceTheme": "startm5",
+          "_styles": {
+            "padding": "clamp(48px, 6vw, 72px) 0 0",
+            "background-color": "@bgColor",
+            "direction": "rtl",
+            "color": "rgba(248, 244, 238, .78)",
+            "background-image": "radial-gradient(700px 300px at 85% 0%, rgba(183, 162, 132, .18), transparent 70%)",
+            ".ma-fwrap": {
+              "max-width": "1200px",
+              "margin": "0 auto",
+              "padding": "0 clamp(16px, 4vw, 40px)"
+            },
+            ".ma-fgrid": {
+              "display": "grid",
+              "grid-template-columns": "1.4fr 1fr 1fr 1.2fr",
+              "gap": "36px"
+            },
+            ".ma-flogo img": {
+              "width": "170px",
+              "height": "auto",
+              "border-radius": "18px !important",
+              "padding": "10px",
+              "background": "#f8f4ee"
+            },
+            ".ma-ftext": {
+              "margin": "16px 0",
+              "line-height": "1.7",
+              "font-size": ".98rem",
+              "max-width": "32ch"
+            },
+            ".ma-fsocial": {
+              "display": "flex",
+              "gap": "10px"
+            },
+            ".ma-fsocial a": {
+              "width": "42px",
+              "height": "42px",
+              "border-radius": "50%",
+              "display": "inline-flex",
+              "align-items": "center",
+              "justify-content": "center",
+              "border": "1px solid rgba(248, 244, 238, .22)",
+              "color": "#f8f4ee !important",
+              "text-decoration": "none !important",
+              "transition": "background .25s"
+            },
+            ".ma-fsocial a:hover": {
+              "background": "@accentColor"
+            },
+            ".ma-fhead": {
+              "color": "#f8f4ee",
+              "font-size": "1.1rem",
+              "font-weight": "600",
+              "margin": "6px 0 14px"
+            },
+            ".ma-fcol ul": {
+              "list-style": "none",
+              "margin": "0",
+              "padding": "0"
+            },
+            ".ma-fcol li": {
+              "margin-bottom": "9px"
+            },
+            ".ma-fcol a, .ma-fcol span": {
+              "color": "rgba(248, 244, 238, .78) !important",
+              "text-decoration": "none !important",
+              "font-size": ".98rem"
+            },
+            ".ma-fcol a:hover": {
+              "color": "@accentColor !important"
+            },
+            ".ma-fcta": {
+              "display": "inline-block",
+              "margin-top": "8px",
+              "padding": "10px 20px",
+              "border-radius": "999px",
+              "background": "@accentColor",
+              "color": "#2f2a18 !important",
+              "font-weight": "600",
+              "font-size": ".98rem"
+            },
+            ".ma-fbottom": {
+              "margin-top": "40px",
+              "padding-top": "18px",
+              "border-top": "1px solid rgba(248, 244, 238, .14)",
+              "display": "flex",
+              "flex-wrap": "wrap",
+              "justify-content": "space-between",
+              "gap": "10px",
+              "font-size": ".88rem",
+              "margin-bottom": "22px"
+            },
+            ".ma-fbottom p": {
+              "margin": "0",
+              "color": "rgba(248, 244, 238, .6)"
+            },
+            ".ma-fbottom a": {
+              "color": "rgba(248, 244, 238, .75) !important",
+              "text-decoration": "none !important"
+            },
+            ".ma-fbottom a:hover": {
+              "color": "@accentColor !important"
+            },
+            "@media (max-width: 991px)": {
+              ".ma-fgrid": {
+                "grid-template-columns": "1fr 1fr"
+              },
+              ".ma-fbrand": {
+                "grid-column": "1 / -1"
+              }
+            },
+            "@media (max-width: 575px)": {
+              ".ma-fgrid": {
+                "gap": "26px"
+              },
+              ".ma-fbottom": {
+                "flex-direction": "column",
+                "text-align": "center"
+              },
+              ".ma-fcol:last-child": {
+                "grid-column": "1 / -1"
+              }
+            },
+            ".ma-fcredit": {
+              "background": "#b7a284",
+              "text-align": "center",
+              "padding": "14px 16px",
+              "font-size": ".95rem"
+            },
+            ".ma-fcredit a": {
+              "color": "#ffffff !important",
+              "text-decoration": "none !important",
+              "font-weight": "500"
+            },
+            ".ma-fcredit a:hover": {
+              "text-decoration": "underline !important"
+            }
+          },
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"ma-footer\" group=\"Custom\" global once=\"footers\">\n  <mbr-parameters>\n    <header>Colors</header>\n    <input type=\"color\" title=\"Background\" name=\"bgColor\" value=\"#2f2a18\">\n    <input type=\"color\" title=\"Accent\" name=\"accentColor\" value=\"#b7a284\">\n  </mbr-parameters>\n  <div class=\"ma-fwrap\">\n    <div class=\"ma-fgrid\">\n      <div class=\"ma-fbrand\">\n        <a href=\"index.html\" class=\"ma-flogo\"><img src=\"@PROJECT_PATH@/assets/images/logo-card.jpg\" alt=\"מא' ועד ת' – הדר נזרית-ראובן\" width=\"680\" height=\"430\"></a>\n        <p class=\"ma-ftext\" mbr-text>מרכז למידה בבאר שבע: הוראה מתקנת, הכנה לכיתה א', מתמטיקה ושפה לכיתות ב'-ו', ודיוק ושטף בקריאה.</p>\n        <div class=\"ma-fsocial\">\n          <a href=\"https://www.facebook.com/p/%D7%9E%D7%90-%D7%AA-%D7%9E%D7%A8%D7%9B%D7%96-%D7%9C%D7%9E%D7%99%D7%93%D7%94-%D7%91%D7%94%D7%A0%D7%94%D7%9C%D7%AA-%D7%94%D7%93%D7%A8-%D7%A0%D7%96%D7%A8%D7%99%D7%AA-%D7%A8%D7%90%D7%95%D7%91%D7%9F-100088353079240/\" target=\"_blank\" rel=\"noopener\" aria-label=\"פייסבוק\"><span mbr-icon class=\"mbr-iconfont socicon-facebook socicon\"></span></a>\n          <a href=\"https://www.instagram.com/merkaz_lemida_a_t/\" target=\"_blank\" rel=\"noopener\" aria-label=\"אינסטגרם\"><span mbr-icon class=\"mbr-iconfont socicon-instagram socicon\"></span></a>\n          <a href=\"https://wa.me/972543982557\" target=\"_blank\" rel=\"noopener\" aria-label=\"וואטסאפ\"><span mbr-icon class=\"mbr-iconfont socicon-whatsapp socicon\"></span></a>\n        </div>\n      </div>\n      <div class=\"ma-fcol\">\n        <h3 class=\"ma-fhead\" mbr-text>ניווט</h3>\n        <ul><li><a href=\"index.html\">דף הבית</a></li><li><a href=\"workshops.html\">הסדנאות</a></li><li><a href=\"articles.html\">מאמרים</a></li><li><a href=\"index.html#faq\">שאלות נפוצות</a></li><li><a href=\"card.html\">כרטיס ביקור</a></li></ul>\n      </div>\n      <div class=\"ma-fcol\">\n        <h3 class=\"ma-fhead\" mbr-text>הסדנאות</h3>\n        <ul><li><a href=\"workshops.html#timeline3-g\">הכנה לכיתה א'</a></li><li><a href=\"workshops.html#timeline3-y\">מתמטיקה ושפה (ב'-ו')</a></li><li><a href=\"workshops.html#timeline3-15\">דיוק ושטף בקריאה (א'-ג')</a></li></ul>\n      </div>\n      <div class=\"ma-fcol\">\n        <h3 class=\"ma-fhead\" mbr-text>צרו קשר</h3>\n        <ul><li><a href=\"tel:+972543982557\" dir=\"ltr\">054-398-2557</a></li><li><a href=\"mailto:hadar30484@walla.com\">hadar30484@walla.com</a></li><li><span>מתנ\"ס הרוח היהודית, באר שבע</span></li></ul>\n        <a class=\"ma-fcta\" href=\"index.html#form02-9\">לשיחת ייעוץ</a>\n      </div>\n    </div>\n    <div class=\"ma-fbottom\">\n      <p class=\"ma-fcopy\" mbr-text>© כל הזכויות שמורות להדר נזרית-ראובן</p>\n      <p class=\"ma-flegal\"><a href=\"privacy.html\">מדיניות פרטיות</a> · <a href=\"terms.html\">תנאי שימוש</a> · <a href=\"accessibility.html\">הצהרת נגישות</a> · <a href=\"card.html\">כרטיס ביקור</a></p>\n    </div>\n  </div>\n  <div class=\"ma-fcredit\"><a href=\"https://thebwas.com\" target=\"_blank\" rel=\"noopener\">האתר נבנה על ידי עמית שכטר</a>, <a href=\"tel:+972537155757\" dir=\"ltr\">053-715-5757</a></div>\n</section>",
+          "_anchor": "ma-footer-2p",
+          "_isUserblock": true,
+          "_cid": "vlugJB6L55",
+          "_protectedParams": [],
+          "_global": true,
+          "_once": "footers",
+          "_params": {}
+        }
+      ]
+    },
+    "article-homework-without-fights.html": {
+      "settings": {
+        "title": "שיעורי בית בלי מלחמות: איך עוזרים לילד ביסודי | מא-ת",
+        "order": 11,
+        "meta_descr": "ריבים על שיעורי בית? הרגלים, סביבה וחלוקה לזמנים שיעזרו לילד ביסודי לעבוד לבד, ומתי הקושי הוא לימודי ולא עצלנות. מדריך להורים.",
+        "header_custom": "<!-- seo -->\n<link rel=\"canonical\" href=\"https://merkaz-lamida-a-t.com/article-homework-without-fights.html\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:locale\" content=\"he_IL\">\n<meta property=\"og:site_name\" content=\"מרכז למידה מא-ת\">\n<meta property=\"og:url\" content=\"https://merkaz-lamida-a-t.com/article-homework-without-fights.html\">\n<meta property=\"og:title\" content=\"שיעורי בית בלי מלחמות: איך עוזרים לילד ביסודי | מא-ת\">\n<meta property=\"og:description\" content=\"ריבים על שיעורי בית? הרגלים, סביבה וחלוקה לזמנים שיעזרו לילד ביסודי לעבוד לבד, ומתי הקושי הוא לימודי ולא עצלנות. מדריך להורים.\">\n<meta property=\"og:image\" content=\"https://merkaz-lamida-a-t.com/assets/images/og-homework.jpg\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">\n<meta property=\"og:image:alt\" content=\"ילד כותב בעיפרון בחוברת עבודה ליד שולחן\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"Article\",\n      \"headline\": \"שיעורי בית בלי מלחמות: איך עוזרים לילד ביסודי בלי לשבת לידו שעתיים\",\n      \"description\": \"ריבים על שיעורי בית? הרגלים, סביבה וחלוקה לזמנים שיעזרו לילד ביסודי לעבוד לבד, ומתי הקושי הוא לימודי ולא עצלנות. מדריך להורים.\",\n      \"datePublished\": \"2026-12-22\",\n      \"inLanguage\": \"he\",\n      \"url\": \"https://merkaz-lamida-a-t.com/article-homework-without-fights.html\",\n      \"mainEntityOfPage\": \"https://merkaz-lamida-a-t.com/article-homework-without-fights.html\",\n      \"image\": \"https://merkaz-lamida-a-t.com/assets/images/gallery-14.jpg\",\n      \"author\": {\n        \"@type\": \"Person\",\n        \"name\": \"הדר נזרית-ראובן\",\n        \"jobTitle\": \"מורה להוראה מתקנת\"\n      },\n      \"publisher\": {\n        \"@type\": \"Organization\",\n        \"name\": \"מרכז למידה מא-ת\",\n        \"logo\": {\n          \"@type\": \"ImageObject\",\n          \"url\": \"https://merkaz-lamida-a-t.com/assets/images/logo-211.jpg\"\n        }\n      }\n    },\n    {\n      \"@type\": \"BreadcrumbList\",\n      \"itemListElement\": [\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 1,\n          \"name\": \"דף הבית\",\n          \"item\": \"https://merkaz-lamida-a-t.com/\"\n        },\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 2,\n          \"name\": \"מאמרים\",\n          \"item\": \"https://merkaz-lamida-a-t.com/articles.html\"\n        },\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 3,\n          \"name\": \"שיעורי בית בלי מלחמות\",\n          \"item\": \"https://merkaz-lamida-a-t.com/article-homework-without-fights.html\"\n        }\n      ]\n    }\n  ]\n}\n</script>",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "_name": "ma-nav",
+          "_sourceTheme": "startm5",
+          "_styles": {
+            "position": "sticky",
+            "top": "0",
+            "z-index": "1030",
+            "direction": "rtl",
+            "padding": "0",
+            "background": "rgba(255, 255, 255, .9)",
+            "-webkit-backdrop-filter": "saturate(160%) blur(14px)",
+            "backdrop-filter": "saturate(160%) blur(14px)",
+            "border-bottom": "1px solid rgba(154, 130, 98, .18)",
+            "box-shadow": "0 10px 30px -24px rgba(58, 52, 28, .5)",
+            ".ma-toggle": {
+              "position": "absolute",
+              "opacity": "0",
+              "pointer-events": "none",
+              "width": "1px",
+              "height": "1px",
+              "display": "none"
+            },
+            ".ma-bar": {
+              "max-width": "1260px",
+              "margin": "0 auto",
+              "height": "80px",
+              "padding": "0 clamp(16px, 3vw, 36px)",
+              "display": "flex",
+              "align-items": "center",
+              "justify-content": "space-between",
+              "gap": "20px"
+            },
+            ".ma-logo": {
+              "display": "block",
+              "flex": "none"
+            },
+            ".ma-logo img": {
+              "height": "60px",
+              "width": "auto",
+              "display": "block",
+              "border-radius": "0 !important",
+              "mix-blend-mode": "multiply"
+            },
+            ".ma-links": {
+              "display": "flex",
+              "align-items": "center",
+              "gap": "2px",
+              "list-style": "none",
+              "margin": "0",
+              "padding": "0"
+            },
+            ".ma-links li": {
+              "position": "relative"
+            },
+            ".ma-link": {
+              "display": "block",
+              "padding": "9px 14px",
+              "border-radius": "999px",
+              "color": "@textColor !important",
+              "font-weight": "500",
+              "font-size": "1rem",
+              "text-decoration": "none !important",
+              "transition": "background .25s, color .25s"
+            },
+            ".ma-link:hover, .ma-link:focus-visible": {
+              "background": "rgba(183, 162, 132, .18)",
+              "color": "@mainColor !important"
+            },
+            ".ma-has-sub > .ma-link::after": {
+              "content": "''",
+              "display": "inline-block",
+              "width": "6px",
+              "height": "6px",
+              "margin-right": "8px",
+              "border-left": "2px solid currentColor",
+              "border-bottom": "2px solid currentColor",
+              "transform": "translateY(-3px) rotate(-45deg)"
+            },
+            ".ma-sub": {
+              "position": "absolute",
+              "top": "calc(100% + 8px)",
+              "right": "0",
+              "min-width": "250px",
+              "list-style": "none",
+              "margin": "0",
+              "padding": "10px",
+              "background": "#ffffff",
+              "border-radius": "18px",
+              "box-shadow": "0 24px 50px -24px rgba(58, 52, 28, .45)",
+              "border": "1px solid rgba(154, 130, 98, .15)",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "translateY(6px)",
+              "transition": "opacity .25s, transform .25s, visibility .25s"
+            },
+            ".ma-sub::before": {
+              "content": "''",
+              "position": "absolute",
+              "top": "-10px",
+              "right": "0",
+              "left": "0",
+              "height": "10px"
+            },
+            ".ma-has-sub:hover .ma-sub, .ma-has-sub:focus-within .ma-sub": {
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "none"
+            },
+            ".ma-sublink": {
+              "display": "block",
+              "padding": "10px 14px",
+              "border-radius": "12px",
+              "color": "@textColor !important",
+              "text-decoration": "none !important",
+              "font-size": ".97rem"
+            },
+            ".ma-sublink:hover": {
+              "background": "#f8f4ee",
+              "color": "@mainColor !important"
+            },
+            ".ma-actions": {
+              "display": "flex",
+              "align-items": "center",
+              "gap": "10px",
+              "flex": "none"
+            },
+            ".ma-phone": {
+              "display": "inline-flex",
+              "align-items": "center",
+              "gap": "8px",
+              "color": "@textColor !important",
+              "text-decoration": "none !important",
+              "font-weight": "500"
+            },
+            ".ma-phone .mbr-iconfont": {
+              "width": "40px",
+              "height": "40px",
+              "border-radius": "50%",
+              "display": "inline-flex",
+              "align-items": "center",
+              "justify-content": "center",
+              "background": "rgba(183, 162, 132, .18)",
+              "color": "@mainColor",
+              "font-size": "18px"
+            },
+            ".ma-cta": {
+              "display": "inline-flex",
+              "align-items": "center",
+              "padding": "11px 22px",
+              "border-radius": "999px",
+              "color": "#ffffff !important",
+              "font-weight": "600",
+              "text-decoration": "none !important",
+              "background": "linear-gradient(120deg, #8a7458, #b7a284)",
+              "box-shadow": "0 12px 24px -14px rgba(58, 52, 28, .7)",
+              "transition": "transform .25s, box-shadow .25s",
+              "white-space": "nowrap"
+            },
+            ".ma-cta:hover": {
+              "transform": "translateY(-2px)",
+              "box-shadow": "0 16px 28px -14px rgba(58, 52, 28, .75)"
+            },
+            ".ma-burger": {
+              "display": "none",
+              "width": "46px",
+              "height": "46px",
+              "border-radius": "50%",
+              "margin": "0",
+              "cursor": "pointer",
+              "background": "rgba(183, 162, 132, .18)",
+              "position": "relative"
+            },
+            ".ma-burger span": {
+              "position": "absolute",
+              "right": "13px",
+              "left": "13px",
+              "height": "2px",
+              "border-radius": "2px",
+              "background": "@textColor",
+              "transition": "transform .3s, opacity .3s, top .3s"
+            },
+            ".ma-burger span:nth-child(1)": {
+              "top": "16px"
+            },
+            ".ma-burger span:nth-child(2)": {
+              "top": "22px"
+            },
+            ".ma-burger span:nth-child(3)": {
+              "top": "28px"
+            },
+            ".ma-toggle:checked ~ .ma-bar .ma-burger span:nth-child(1)": {
+              "top": "22px",
+              "transform": "rotate(45deg)"
+            },
+            ".ma-toggle:checked ~ .ma-bar .ma-burger span:nth-child(2)": {
+              "opacity": "0"
+            },
+            ".ma-toggle:checked ~ .ma-bar .ma-burger span:nth-child(3)": {
+              "top": "22px",
+              "transform": "rotate(-45deg)"
+            },
+            ".ma-toggle:focus-visible ~ .ma-bar .ma-burger": {
+              "outline": "3px solid @mainColor",
+              "outline-offset": "2px"
+            },
+            ".ma-panel": {
+              "display": "none"
+            },
+            "@media (max-width: 1100px)": {
+              ".ma-phone-num": {
+                "display": "none"
+              }
+            },
+            "@media (max-width: 991px)": {
+              ".ma-menu": {
+                "display": "none"
+              },
+              ".ma-burger": {
+                "display": "block"
+              },
+              ".ma-bar": {
+                "height": "68px"
+              },
+              ".ma-logo img": {
+                "height": "48px"
+              },
+              ".ma-actions .ma-cta": {
+                "display": "none"
+              },
+              ".ma-panel": {
+                "display": "flex",
+                "flex-direction": "column",
+                "justify-content": "space-between",
+                "position": "fixed",
+                "top": "68px",
+                "right": "0",
+                "left": "0",
+                "height": "calc(100vh - 68px)",
+                "overflow-y": "auto",
+                "padding": "18px 22px 28px",
+                "background": "#f8f4ee",
+                "opacity": "0",
+                "visibility": "hidden",
+                "transform": "translateY(-8px)",
+                "transition": "opacity .3s, transform .3s, visibility .3s"
+              },
+              ".ma-toggle:checked ~ .ma-panel": {
+                "opacity": "1",
+                "visibility": "visible",
+                "transform": "none"
+              },
+              ".ma-plinks": {
+                "list-style": "none",
+                "margin": "0",
+                "padding": "0"
+              },
+              ".ma-plinks > li": {
+                "border-bottom": "1px solid rgba(154, 130, 98, .2)"
+              },
+              ".ma-plinks .ma-link": {
+                "font-size": "1.35rem",
+                "padding": "14px 4px",
+                "border-radius": "0",
+                "background": "none !important"
+              },
+              ".ma-plinks .ma-sub": {
+                "position": "static",
+                "opacity": "1",
+                "visibility": "visible",
+                "transform": "none",
+                "box-shadow": "none",
+                "border": "0",
+                "background": "transparent",
+                "padding": "0 14px 10px",
+                "min-width": "0"
+              },
+              ".ma-plinks .ma-has-sub > .ma-link::after": {
+                "display": "none"
+              },
+              ".ma-pfoot": {
+                "display": "flex",
+                "flex-direction": "column",
+                "gap": "12px",
+                "padding-top": "22px"
+              },
+              ".ma-pfoot .ma-cta": {
+                "justify-content": "center",
+                "padding": "15px"
+              },
+              ".ma-pphone": {
+                "text-align": "center",
+                "color": "@textColor !important",
+                "font-size": "1.1rem",
+                "text-decoration": "none !important"
+              },
+              "-webkit-backdrop-filter": "none",
+              "backdrop-filter": "none",
+              "background": "#ffffff",
+              "overflow": "visible",
+              ".ma-toggle": {
+                "display": "block"
+              }
+            }
+          },
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"ma-nav\" group=\"Custom\" global once=\"menu\" always-top not-draggable>\n  <mbr-parameters>\n    <header>Colors</header>\n    <input type=\"color\" title=\"Main\" name=\"mainColor\" value=\"#5e4b30\">\n    <input type=\"color\" title=\"Text\" name=\"textColor\" value=\"#3a341c\">\n  </mbr-parameters>\n  <input type=\"checkbox\" id=\"maNavToggle\" class=\"ma-toggle\" aria-label=\"פתיחת התפריט\">\n  <div class=\"ma-bar\">\n    <a class=\"ma-logo\" href=\"index.html\" aria-label=\"מרכז למידה מא-ת – דף הבית\"><img src=\"@PROJECT_PATH@/assets/images/logo-card.jpg\" alt=\"מא' ועד ת' – הדר נזרית-ראובן\" width=\"680\" height=\"430\"></a>\n    <nav class=\"ma-menu\" aria-label=\"תפריט ראשי\"><ul class=\"ma-links\"><li class=\"ma-has-sub\"><a class=\"ma-link\" href=\"workshops.html\" mbr-text>הסדנאות</a><ul class=\"ma-sub\"><li><a class=\"ma-sublink\" href=\"workshops.html#timeline3-g\" mbr-text>הכנה לכיתה א'</a></li><li><a class=\"ma-sublink\" href=\"workshops.html#timeline3-y\" mbr-text>מתמטיקה ושפה (ב'-ו')</a></li><li><a class=\"ma-sublink\" href=\"workshops.html#timeline3-15\" mbr-text>דיוק ושטף בקריאה (א'-ג')</a></li><li><a class=\"ma-sublink\" href=\"workshops.html\" mbr-text>כל הסדנאות</a></li></ul></li><li><a class=\"ma-link\" href=\"index.html#slider01-1s\" mbr-text>ערכת ההכנה</a></li><li><a class=\"ma-link\" href=\"index.html#people03-k\" mbr-text>אודות</a></li><li><a class=\"ma-link\" href=\"articles.html\" mbr-text>מאמרים</a></li><li><a class=\"ma-link\" href=\"index.html#faq\" mbr-text>שאלות נפוצות</a></li><li><a class=\"ma-link\" href=\"index.html#contacts3-s\" mbr-text>צור קשר</a></li></ul></nav>\n    <div class=\"ma-actions\">\n      <a class=\"ma-phone\" href=\"tel:+972543982557\" aria-label=\"התקשרו 054-398-2557\"><span mbr-icon class=\"mbr-iconfont mobi-mbri-phone mobi-mbri\"></span><span class=\"ma-phone-num\" dir=\"ltr\">054-398-2557</span></a>\n      <a class=\"ma-cta\" href=\"index.html#form02-9\" mbr-text>לשיחת ייעוץ</a>\n      <label for=\"maNavToggle\" class=\"ma-burger\" aria-hidden=\"true\"><span></span><span></span><span></span></label>\n    </div>\n  </div>\n  <div class=\"ma-panel\">\n    <ul class=\"ma-plinks\"><li class=\"ma-has-sub\"><a class=\"ma-link\" href=\"workshops.html\" mbr-text>הסדנאות</a><ul class=\"ma-sub\"><li><a class=\"ma-sublink\" href=\"workshops.html#timeline3-g\" mbr-text>הכנה לכיתה א'</a></li><li><a class=\"ma-sublink\" href=\"workshops.html#timeline3-y\" mbr-text>מתמטיקה ושפה (ב'-ו')</a></li><li><a class=\"ma-sublink\" href=\"workshops.html#timeline3-15\" mbr-text>דיוק ושטף בקריאה (א'-ג')</a></li><li><a class=\"ma-sublink\" href=\"workshops.html\" mbr-text>כל הסדנאות</a></li></ul></li><li><a class=\"ma-link\" href=\"index.html#slider01-1s\" mbr-text>ערכת ההכנה</a></li><li><a class=\"ma-link\" href=\"index.html#people03-k\" mbr-text>אודות</a></li><li><a class=\"ma-link\" href=\"articles.html\" mbr-text>מאמרים</a></li><li><a class=\"ma-link\" href=\"index.html#faq\" mbr-text>שאלות נפוצות</a></li><li><a class=\"ma-link\" href=\"index.html#contacts3-s\" mbr-text>צור קשר</a></li></ul>\n    <div class=\"ma-pfoot\"><a class=\"ma-cta\" href=\"index.html#form02-9\">לשיחת ייעוץ</a><a class=\"ma-pphone\" href=\"tel:+972543982557\" dir=\"ltr\">054-398-2557</a></div>\n  </div>\n</section>",
+          "_anchor": "ma-nav-2o",
+          "_isUserblock": true,
+          "_cid": "vRGkt8Mdn0",
+          "_protectedParams": [],
+          "_global": true,
+          "_once": "menu",
+          "_params": {}
+        },
+        {
+          "_name": "ma-article",
+          "_sourceTheme": "startm5",
+          "_styles": {
+            "padding-top": "(@paddingTop * 1rem)",
+            "padding-bottom": "(@paddingBottom * 1rem)",
+            "background-color": "@bgColor",
+            "direction": "rtl",
+            "color": "@textColor",
+            ".ma-wrap": {
+              "max-width": "780px",
+              "margin": "0 auto"
+            },
+            ".ma-crumbs": {
+              "display": "flex",
+              "flex-wrap": "wrap",
+              "gap": "8px",
+              "font-size": "1rem",
+              "color": "#5e4b30",
+              "margin-bottom": "1.5rem"
+            },
+            ".ma-crumbs a": {
+              "color": "@mainColor",
+              "text-decoration": "none"
+            },
+            ".ma-crumbs a:hover": {
+              "text-decoration": "underline"
+            },
+            ".ma-tag": {
+              "display": "inline-block",
+              "background": "rgba(183, 162, 132, .18)",
+              "color": "#5e4b30",
+              "border-radius": "999px",
+              "padding": "4px 14px",
+              "font-size": ".95rem",
+              "font-weight": "700",
+              "margin-bottom": "1rem"
+            },
+            ".ma-art-title": {
+              "color": "@textColor",
+              "margin-bottom": "1rem",
+              "line-height": "1.2"
+            },
+            ".ma-lead": {
+              "color": "#5b5446",
+              "margin-bottom": "1rem",
+              "line-height": "1.6"
+            },
+            ".ma-byline": {
+              "color": "#5e4b30",
+              "font-size": "1rem",
+              "margin": "0"
+            },
+            ".ma-hero": {
+              "margin": "2.5rem 0",
+              "border-radius": "26px",
+              "overflow": "hidden",
+              "box-shadow": "0 24px 50px -28px rgba(58, 52, 28, .45)"
+            },
+            ".ma-hero img": {
+              "display": "block",
+              "width": "100%",
+              "height": "auto",
+              "max-height": "520px",
+              "object-fit": "cover",
+              "border-radius": "0"
+            },
+            ".ma-content h2": {
+              "color": "@textColor",
+              "margin": "2.5rem 0 1rem",
+              "padding-right": "14px",
+              "border-right": "4px solid @mainColor"
+            },
+            ".ma-content p": {
+              "color": "#3f3a2c",
+              "line-height": "1.85",
+              "margin-bottom": "1.1rem"
+            },
+            ".ma-content ul": {
+              "margin": "0 0 1.4rem",
+              "padding-right": "1.25rem",
+              "padding-left": "0"
+            },
+            ".ma-content li": {
+              "color": "#3f3a2c",
+              "line-height": "1.8",
+              "margin-bottom": ".5rem"
+            },
+            ".ma-content li::marker": {
+              "color": "@mainColor"
+            },
+            ".ma-cta": {
+              "margin-top": "3rem",
+              "padding": "32px 28px",
+              "border-radius": "24px",
+              "background": "@mainColor",
+              "color": "#ffffff",
+              "text-align": "center"
+            },
+            ".ma-cta-title": {
+              "color": "#ffffff",
+              "margin-bottom": ".5rem"
+            },
+            ".ma-cta-text": {
+              "color": "#ffffff",
+              "opacity": ".92",
+              "margin-bottom": "0"
+            },
+            ".ma-cta .mbr-section-btn": {
+              "margin-top": "1.25rem"
+            },
+            ".ma-cta .btn-white": {
+              "color": "#3a341c !important"
+            },
+            ".ma-related": {
+              "margin-top": "3.5rem"
+            },
+            ".ma-related-title": {
+              "color": "@textColor",
+              "margin-bottom": "1.25rem"
+            },
+            ".ma-related-grid": {
+              "display": "grid",
+              "grid-template-columns": "1fr",
+              "gap": "16px"
+            },
+            "@media (min-width: 768px)": {
+              ".ma-related-grid": {
+                "grid-template-columns": "1fr 1fr"
+              }
+            },
+            ".ma-related-card": {
+              "display": "flex",
+              "gap": "14px",
+              "align-items": "center",
+              "padding": "12px",
+              "background": "#ffffff",
+              "border-radius": "18px",
+              "text-decoration": "none",
+              "box-shadow": "0 12px 30px -22px rgba(58, 52, 28, .4)",
+              "transition": "transform .3s ease"
+            },
+            ".ma-related-card:hover": {
+              "transform": "translateY(-4px)"
+            },
+            ".ma-related-card img": {
+              "width": "84px",
+              "height": "84px",
+              "object-fit": "cover",
+              "border-radius": "14px",
+              "flex": "none"
+            },
+            ".ma-related-card span": {
+              "color": "@textColor",
+              "font-weight": "700",
+              "line-height": "1.4",
+              "font-size": "1.05rem"
+            },
+            ".ma-content a": {
+              "color": "@mainColor",
+              "text-decoration": "underline"
+            },
+            ".ma-content h3": {
+              "color": "@textColor",
+              "margin": "1.5rem 0 .4rem",
+              "font-size": "1.2rem"
+            },
+            ".ma-content a[href^=\"tel\"]": {
+              "white-space": "nowrap"
+            }
+          },
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"ma-article\" group=\"Custom\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"12\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"12\" step=\"1\" value=\"6\">\n    <header>Colors</header>\n    <input type=\"color\" title=\"Main\" name=\"mainColor\" value=\"#5e4b30\">\n    <input type=\"color\" title=\"Text\" name=\"textColor\" value=\"#3a341c\">\n    <input type=\"color\" title=\"Background\" name=\"bgColor\" value=\"#ffffff\">\n  </mbr-parameters>\n  <div class=\"container\">\n    <div class=\"ma-wrap\">\n      <nav class=\"ma-crumbs\" aria-label=\"מיקום בעמוד\"><a href=\"index.html\">דף הבית</a><span aria-hidden=\"true\">/</span><a href=\"articles.html\">מאמרים</a></nav>\n      <span class=\"ma-tag\" mbr-text data-app-selector=\".ma-tag\">שיעורי בית</span>\n      <h1 class=\"ma-art-title mbr-fonts-style\" mbr-theme-style=\"display-2\" mbr-text data-app-selector=\".ma-art-title\"><strong>שיעורי בית בלי מלחמות: איך עוזרים לילד ביסודי בלי לשבת לידו שעתיים</strong></h1>\n      <p class=\"ma-lead mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-lead\">אפשר לעזור לילד בשיעורי בית בלי לשבת לידו כל הערב. קובעים זמן ומקום קבועים, מחלקים את העבודה לחלקים קצרים, ואתם נשארים בתפקיד של מי שמכוון ולא של מי שפותר. וכשהריבים חוזרים כל יום, שווה לבדוק אם מאחורי ה\"לא בא לי\" מסתתר קושי לימודי אמיתי.</p>\n      <p class=\"ma-byline\" mbr-text data-app-selector=\".ma-byline\">מאת הדר נזרית-ראובן, מורה להוראה מתקנת · מרכז למידה מא-ת, באר שבע</p>\n      <figure class=\"ma-hero\"><img src=\"@PROJECT_PATH@/assets/images/gallery-14.jpg\" alt=\"ילד כותב בעיפרון בחוברת עבודה ליד שולחן\"></figure>\n      <div class=\"ma-content\">\n      <h2 class=\"mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-content h2\"><strong>למה שיעורי בית הופכים לשדה קרב</strong></h2>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">הילד חוזר אחרי יום ארוך. הוא עייף, רעב, ולפעמים גם מתוסכל ממשהו שקרה בכיתה. אתם חוזרים מהעבודה עם רשימת משימות משלכם. ואז נפתחת המחברת.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">ברוב הבתים הוויכוח בכלל לא על דף העבודה. הוא על השאלה של מי האחריות. כשההורה לוקח על עצמו את התפקיד של \"מי שדואג שזה ייגמר\", הילד מוותר על התפקיד הזה בשמחה. ומשם הדרך לצעקות קצרה.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">החדשות הטובות: את רוב הוויכוחים אפשר למנוע עוד לפני שהם מתחילים, בעזרת סדר יום פשוט ומילים קצת אחרות. הרעיונות כאן מגיעים מעולם ההוראה המתקנת שבו עובדים ב<a href=\"index.html\">מרכז למידה מא-ת בבאר שבע</a>, והם מתאימים לרוב הבתים, גם בלי שום מסגרת נוספת.</p>\n      <h2 class=\"mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-content h2\"><strong>הרגלים וסביבה: הבסיס שחוסך את רוב הוויכוחים</strong></h2>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\"><strong>שעה קבועה.</strong> כשהזמן להכנת שיעורים קבוע, אין צורך לנהל עליו משא ומתן כל יום מחדש. רוב הילדים צריכים קודם לאכול משהו ולנשום רגע, ורק אחר כך לשבת.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\"><strong>מקום קבוע.</strong> שולחן שקט, בלי טלוויזיה ברקע ובלי טלפון בהישג יד. כל מה שצריך מוכן מראש: עיפרון מחודד, מחק, סרגל, מחברות. כל קימה לחפש מחק היא הזדמנות להיעלם לחצי שעה.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\"><strong>הילד מתכנן.</strong> לפני שמתחילים, הוא מסתכל ברשימה ומחליט בעצמו באיזה סדר לעבוד. זה נשמע קטן, אבל ההחלטה הזו מעבירה אליו את הבעלות על המשימה.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">אצל ילדי כיתה א׳ ההרגל הזה נבנה מאפס, ועל כך יש פירוט נוסף ב<a href=\"article-first-grade.html\">מאמר על המעבר לכיתה א׳</a>. לילדים שעוד בגן, <a href=\"index.html#features6-4\">ערכת ההכנה לכיתה א׳ לתרגול בבית</a> יכולה להיות טעימה ראשונה מישיבה קצרה וקבועה ליד שולחן, בלי לחץ של ציונים.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">והרגלים שנבנים עכשיו ילוו אותם עוד שנים. ב<a href=\"article-middle-school.html\">מעבר לחטיבת הביניים</a> כמות החומר גדלה, ומי שכבר יודע לתכנן ולשבת לבד מגיע לשם עם יתרון של ממש.</p>\n      <h2 class=\"mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-content h2\"><strong>חלוקה לזמנים: קצר, ברור ועם הפסקות</strong></h2>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">ילד ביסודי מתקשה להחזיק ריכוז לאורך זמן, וזה טבעי לגמרי. לכן במקום \"שב עד שתסיים\", עדיף לחלק.</p>\n      <ul class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\">\n        <li mbr-text data-app-selector=\".ma-content li\">פרק עבודה קצר, ואחריו הפסקה קצרה וברורה: לשתות, לקפוץ, ולחזור.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">שעון עצר או טיימר עוזרים. הם מוציאים אתכם מתפקיד השוטר.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">ילד צעיר צריך פרקי עבודה קצרים יותר מילד בכיתה ו׳. התאימו לגיל ולילד שלכם.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">יש ילדים שמתחילים טוב עם משימה קלה שמחממת אותם. אחרים מעדיפים \"לחסל\" את הקשה כשהם רעננים. נסו את שתי הדרכים ותראו מה עובד.</li>\n      </ul>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">ומה אתם עושים בזמן הזה? אתם בסביבה. מבשלים, עונים למיילים, קוראים. זמינים לשאלה, אבל לא יושבים צמודים. הנוכחות שלכם נותנת ביטחון, והמרחק נותן לו מקום לעבוד לבד.</p>\n      <h2 class=\"mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-content h2\"><strong>מתי לעזור ומתי לעצור</strong></h2>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\"><strong>כדאי לעזור כש:</strong></p>\n      <ul class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\">\n        <li mbr-text data-app-selector=\".ma-content li\">הילד לא מבין את ההוראה. קראו אותה יחד ובקשו ממנו להסביר במילים שלו מה צריך לעשות.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">הוא נתקע בתחילת הדרך. פתרו יחד דוגמה אחת, ואת השאר הוא עושה לבד.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">אפשר לקדם אותו בשאלה מכוונת במקום בתשובה.</li>\n      </ul>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\"><strong>כדאי לעצור כש:</strong></p>\n      <ul class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\">\n        <li mbr-text data-app-selector=\".ma-content li\">אתם מוצאים את עצמכם כותבים במקומו.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">יש בכי, צעקות או מחברת שנזרקת.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">העבודה נמשכת הרבה מעבר למה שנראה סביר לגיל.</li>\n      </ul>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">במצבים כאלה מותר לסגור את המחברת ולכתוב למורה הערה קצרה. שיעורי הבית הם של הילד, וגם הטעויות שלו. דף שחזר עם טעויות מראה למורה בדיוק איפה צריך לחזק. דף שההורה תיקן מסתיר את זה.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">אם הנקודה שבה הוא נתקע חוזרת שוב ושוב, למשל אותו סוג של תרגיל, שווה לקרוא על <a href=\"article-math-difficulties.html\">קשיים בחשבון ואיך מזהים אותם</a>. ואם ההיתקעות היא בקריאת ההוראות עצמן, יש מאמר על <a href=\"article-reading-fluency.html\">שטף בקריאה</a> שמסביר למה זה קורה.</p>\n      <h2 class=\"mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-content h2\"><strong>מה לומר במקום \"תתרכז\"</strong></h2>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">\"תתרכז\" הוא משפט שאף ילד לא יודע מה לעשות איתו. הוא לא אומר לו מה הצעד הבא. כמה ניסוחים שעובדים טוב יותר:</p>\n      <ul class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\">\n        <li mbr-text data-app-selector=\".ma-content li\">\"בוא נקרא יחד את ההוראה. מה מבקשים כאן?\"</li>\n        <li mbr-text data-app-selector=\".ma-content li\">\"איזה תרגיל נראה לך הכי קל? נתחיל ממנו.\"</li>\n        <li mbr-text data-app-selector=\".ma-content li\">\"תראה לי איך חשבת.\" (גם כשהתשובה שגויה)</li>\n        <li mbr-text data-app-selector=\".ma-content li\">\"עבדת יפה על החלק הזה. מגיעה לך הפסקה קצרה.\"</li>\n        <li mbr-text data-app-selector=\".ma-content li\">\"זה קשה עכשיו. זה לא אומר שאתה לא מסוגל.\"</li>\n      </ul>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">שימו לב למה שמשבחים: את המאמץ, את הדרך, את ההתמדה. לא את \"החכם\". ילד שמקבל מחמאה על מאמץ מוכן יותר לנסות גם כשקשה.</p>\n      <h2 class=\"mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-content h2\"><strong>עצלנות או קושי לימודי? סימנים שכדאי לשים לב אליהם</strong></h2>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">הורים רבים מתלבטים אם הילד \"פשוט לא רוצה\" או שבאמת קשה לו. כמה סימנים שכדאי לעצור עליהם:</p>\n      <ul class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\">\n        <li mbr-text data-app-selector=\".ma-content li\">הוא מבין היטב בעל פה, אבל בכתב משהו \"נתקע\".</li>\n        <li mbr-text data-app-selector=\".ma-content li\">הקריאה איטית ומאומצת, או שהוא מנחש מילים לפי האות הראשונה.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">אותן טעויות חוזרות שוב ושוב, גם אחרי הסבר.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">הכנת השיעורים לוקחת לו הרבה יותר זמן מאשר לחברים.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">כאבי בטן או ראש דווקא לפני שיעורי בית, או משפטים כמו \"אני טיפש\".</li>\n      </ul>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">באתר כל זכות מתוארות <a href=\"https://www.kolzchut.org.il/he/לקויות_למידה\" target=\"_blank\" rel=\"noopener\">לקויות למידה</a> כקשת רחבה של קשיים על רקע נוירולוגי, שבהם הקושי הלימודי לא מתיישב עם היכולות של האדם בתחומים אחרים. במילים פשוטות: ילד חכם וסקרן שמתקשה במשימה מסוימת הוא לא בהכרח עצלן.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\"><a href=\"index.html#people03-k\">הדר נזרית-ראובן</a>, בעלת תואר ראשון בחינוך מיוחד ו-15 שנות ניסיון בהוראה מתקנת, אינה מאבחנת ואינה מטפלת רפואית. אם עולה חשד לקושי, האבחון נעשה אצל אנשי מקצוע מוסמכים. מה שכן אפשר לעשות במקביל הוא לחזק את המיומנויות עצמן.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">במרכז הלמידה עובדים בקבוצות קטנות במתנ\"ס הרוח היהודית בבאר שבע, עם תוכנית אישית לכל תלמיד. ל<a href=\"workshops.html#timeline3-15\">דיוק ושטף בקריאה בכיתות א׳-ג׳</a> יש סדנה ייעודית, וכך גם ל<a href=\"workshops.html#timeline3-y\">מתמטיקה ושפה בכיתות ב׳-ו׳</a>. לילדים לפני העלייה לבית הספר יש <a href=\"workshops.html#timeline3-g\">סדנת הכנה לכיתה א׳</a>. אפשר לראות את <a href=\"workshops.html\">כל הסדנאות</a> במקום אחד, וגם לקרוא <a href=\"workshops.html#testimonials2-1v\">מה הורים כתבו</a> על החוויה.</p>\n      <h2 class=\"mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-content h2\"><strong>שותפות עם המורה</strong></h2>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">המורה היא השותפה הכי חשובה שלכם בעניין הזה. כמה שאלות שכדאי לשאול אותה:</p>\n      <ul class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\">\n        <li mbr-text data-app-selector=\".ma-content li\">מה המטרה של שיעורי הבית: תרגול, חזרה או הכנה לשיעור הבא?</li>\n        <li mbr-text data-app-selector=\".ma-content li\">כמה זמן אמורה המשימה לקחת?</li>\n        <li mbr-text data-app-selector=\".ma-content li\">מה היא רואה בכיתה? האם הקושי שאתם רואים בבית מופיע גם שם?</li>\n      </ul>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">ספרו לה גם מה אתם רואים, בלי להאשים ובלי להתנצל. \"הוא יושב על דף אחד הרבה מאוד זמן, ובסוף מוותר\" הוא מידע שימושי מאוד בשבילה.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">כדי להבין את הקשר עם בית הספר מכל הצדדים, יש ב<a href=\"https://www.kolzchut.org.il/he/זכותון_הורים_לילדים_מעל_גיל_6\" target=\"_blank\" rel=\"noopener\">זכותון ההורים לילדים מעל גיל 6 של כל זכות</a> מידע מרוכז על היחסים בין ההורים לבית הספר. מידע רשמי ועדכונים מופיעים ב<a href=\"https://parents.education.gov.il/\" target=\"_blank\" rel=\"noopener\">פורטל ההורים של משרד החינוך</a>, ומי שרוצה לקרוא את הנוסח המלא של <a href=\"https://he.wikisource.org/wiki/חוק_זכויות_התלמיד\" target=\"_blank\" rel=\"noopener\">חוק זכויות התלמיד</a> ימצא אותו באתר ויקיטקסט.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">עוד רעיונות תמצאו ב<a href=\"articles.html\">מאמרים נוספים להורים</a> וב<a href=\"index.html#faq\">שאלות שהורים שואלים לעיתים קרובות</a>.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">אם תרצו לחשוב יחד על הילד שלכם ועל מה שקורה אצלכם סביב השולחן, אפשר לקבוע שיחת ייעוץ עם הדר. <a href=\"index.html#form02-9\">השאירו פרטים בטופס</a> או התקשרו ל-<a href=\"tel:+972543982557\">054-398-2557</a>. את הטלפון ושאר <a href=\"index.html#contacts3-s\">פרטי הקשר</a> אפשר לשמור גם מ<a href=\"card.html\">כרטיס הביקור</a>.</p>\n      <h2 class=\"mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-content h2\"><strong>שאלות נפוצות</strong></h2>\n      <h3 class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content h3\"><strong>כמה זמן ילד ביסודי צריך לשבת על שיעורי בית?</strong></h3>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">אין מספר אחד שמתאים לכולם. שאלו את המורה כמה זמן המשימה אמורה לקחת, ואם הילד שלכם עובד הרבה יותר מזה באופן קבוע, ספרו לה.</p>\n      <h3 class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content h3\"><strong>האם לבדוק לו את שיעורי הבית ולתקן?</strong></h3>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">אפשר להציץ ולשאול \"רוצה שנעבור על זה יחד?\", אבל לא לתקן במקומו. הטעויות שלו עוזרות למורה להבין מה צריך לחזק.</p>\n      <h3 class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content h3\"><strong>הילד אומר שאין לו שיעורי בית, ואז מתברר שיש. מה עושים?</strong></h3>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">קבעו עם המורה דרך פשוטה לדעת מה ניתן, ובקשו מהילד לרשום את המשימות בעצמו. המטרה היא לבנות אחריות, לא לתפוס אותו.</p>\n      <h3 class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content h3\"><strong>הדר יכולה לאבחן אם יש לילד לקות למידה?</strong></h3>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">לא. הדר אינה מאבחנת ואינה מטפלת רפואית. היא עובדת על חיזוק מיומנויות קריאה, שפה וחשבון בקבוצות קטנות, עם תוכנית אישית לכל ילד.</p>\n      </div>\n      <div class=\"ma-cta\">\n        <h2 class=\"ma-cta-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-cta-title\"><strong>רוצים לחשוב יחד על הילד שלכם?</strong></h2>\n        <p class=\"ma-cta-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-cta-text\">השאירו פרטים באתר או התקשרו ל-054-398-2557. נשמח לשמוע מה קורה, לענות על כל שאלה ולבדוק יחד איזו קבוצה מתאימה.</p>\n        <div class=\"mbr-section-btn\" mbr-buttons mbr-theme-style=\"display-7\" data-toolbar=\"-mbrBtnMove\"><a class=\"btn btn-white\" href=\"tel:+972543982557\" data-app-placeholder=\"Type Text\">054-398-2557</a> <a class=\"btn btn-white-outline\" href=\"index.html#form02-9\" data-app-placeholder=\"Type Text\">השאירו פרטים</a></div>\n      </div>\n      <div class=\"ma-related\">\n        <h2 class=\"ma-related-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-related-title\"><strong>מאמרים נוספים</strong></h2>\n        <div class=\"ma-related-grid\">\n        <a class=\"ma-related-card\" href=\"article-remedial-teaching-beer-sheva.html\"><img src=\"@PROJECT_PATH@/assets/images/gallery-11.jpg\" alt=\"ילדים כותבים על לוחות מחיקים בשיעור חיזוק קריאה\" loading=\"lazy\"><span mbr-text data-app-selector=\".ma-related-card span\">הוראה מתקנת בבאר שבע</span></a>\n        <a class=\"ma-related-card\" href=\"article-math-difficulties.html\"><img src=\"@PROJECT_PATH@/assets/images/gallery-06.jpg\" alt=\"ילדים לומדים עם מורה בשיעור מתמטיקה ושפה בקבוצה קטנה\" loading=\"lazy\"><span mbr-text data-app-selector=\".ma-related-card span\">קשיים בחשבון בכיתות ב'-ד'</span></a>\n        </div>\n        <div class=\"mbr-section-btn\" mbr-buttons mbr-theme-style=\"display-7\" data-toolbar=\"-mbrBtnMove\"><a class=\"btn btn-primary-outline\" href=\"articles.html\" data-app-placeholder=\"Type Text\">לכל המאמרים</a></div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_anchor": "ma-article-3a",
+          "_isUserblock": true,
+          "_cid": "vHw7kQ2nLd",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        },
+        {
+          "_name": "ma-footer",
+          "_sourceTheme": "startm5",
+          "_styles": {
+            "padding": "clamp(48px, 6vw, 72px) 0 0",
+            "background-color": "@bgColor",
+            "direction": "rtl",
+            "color": "rgba(248, 244, 238, .78)",
+            "background-image": "radial-gradient(700px 300px at 85% 0%, rgba(183, 162, 132, .18), transparent 70%)",
+            ".ma-fwrap": {
+              "max-width": "1200px",
+              "margin": "0 auto",
+              "padding": "0 clamp(16px, 4vw, 40px)"
+            },
+            ".ma-fgrid": {
+              "display": "grid",
+              "grid-template-columns": "1.4fr 1fr 1fr 1.2fr",
+              "gap": "36px"
+            },
+            ".ma-flogo img": {
+              "width": "170px",
+              "height": "auto",
+              "border-radius": "18px !important",
+              "padding": "10px",
+              "background": "#f8f4ee"
+            },
+            ".ma-ftext": {
+              "margin": "16px 0",
+              "line-height": "1.7",
+              "font-size": ".98rem",
+              "max-width": "32ch"
+            },
+            ".ma-fsocial": {
+              "display": "flex",
+              "gap": "10px"
+            },
+            ".ma-fsocial a": {
+              "width": "42px",
+              "height": "42px",
+              "border-radius": "50%",
+              "display": "inline-flex",
+              "align-items": "center",
+              "justify-content": "center",
+              "border": "1px solid rgba(248, 244, 238, .22)",
+              "color": "#f8f4ee !important",
+              "text-decoration": "none !important",
+              "transition": "background .25s"
+            },
+            ".ma-fsocial a:hover": {
+              "background": "@accentColor"
+            },
+            ".ma-fhead": {
+              "color": "#f8f4ee",
+              "font-size": "1.1rem",
+              "font-weight": "600",
+              "margin": "6px 0 14px"
+            },
+            ".ma-fcol ul": {
+              "list-style": "none",
+              "margin": "0",
+              "padding": "0"
+            },
+            ".ma-fcol li": {
+              "margin-bottom": "9px"
+            },
+            ".ma-fcol a, .ma-fcol span": {
+              "color": "rgba(248, 244, 238, .78) !important",
+              "text-decoration": "none !important",
+              "font-size": ".98rem"
+            },
+            ".ma-fcol a:hover": {
+              "color": "@accentColor !important"
+            },
+            ".ma-fcta": {
+              "display": "inline-block",
+              "margin-top": "8px",
+              "padding": "10px 20px",
+              "border-radius": "999px",
+              "background": "@accentColor",
+              "color": "#2f2a18 !important",
+              "font-weight": "600",
+              "font-size": ".98rem"
+            },
+            ".ma-fbottom": {
+              "margin-top": "40px",
+              "padding-top": "18px",
+              "border-top": "1px solid rgba(248, 244, 238, .14)",
+              "display": "flex",
+              "flex-wrap": "wrap",
+              "justify-content": "space-between",
+              "gap": "10px",
+              "font-size": ".88rem",
+              "margin-bottom": "22px"
+            },
+            ".ma-fbottom p": {
+              "margin": "0",
+              "color": "rgba(248, 244, 238, .6)"
+            },
+            ".ma-fbottom a": {
+              "color": "rgba(248, 244, 238, .75) !important",
+              "text-decoration": "none !important"
+            },
+            ".ma-fbottom a:hover": {
+              "color": "@accentColor !important"
+            },
+            "@media (max-width: 991px)": {
+              ".ma-fgrid": {
+                "grid-template-columns": "1fr 1fr"
+              },
+              ".ma-fbrand": {
+                "grid-column": "1 / -1"
+              }
+            },
+            "@media (max-width: 575px)": {
+              ".ma-fgrid": {
+                "gap": "26px"
+              },
+              ".ma-fbottom": {
+                "flex-direction": "column",
+                "text-align": "center"
+              },
+              ".ma-fcol:last-child": {
+                "grid-column": "1 / -1"
+              }
+            },
+            ".ma-fcredit": {
+              "background": "#b7a284",
+              "text-align": "center",
+              "padding": "14px 16px",
+              "font-size": ".95rem"
+            },
+            ".ma-fcredit a": {
+              "color": "#ffffff !important",
+              "text-decoration": "none !important",
+              "font-weight": "500"
+            },
+            ".ma-fcredit a:hover": {
+              "text-decoration": "underline !important"
+            }
+          },
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"ma-footer\" group=\"Custom\" global once=\"footers\">\n  <mbr-parameters>\n    <header>Colors</header>\n    <input type=\"color\" title=\"Background\" name=\"bgColor\" value=\"#2f2a18\">\n    <input type=\"color\" title=\"Accent\" name=\"accentColor\" value=\"#b7a284\">\n  </mbr-parameters>\n  <div class=\"ma-fwrap\">\n    <div class=\"ma-fgrid\">\n      <div class=\"ma-fbrand\">\n        <a href=\"index.html\" class=\"ma-flogo\"><img src=\"@PROJECT_PATH@/assets/images/logo-card.jpg\" alt=\"מא' ועד ת' – הדר נזרית-ראובן\" width=\"680\" height=\"430\"></a>\n        <p class=\"ma-ftext\" mbr-text>מרכז למידה בבאר שבע: הוראה מתקנת, הכנה לכיתה א', מתמטיקה ושפה לכיתות ב'-ו', ודיוק ושטף בקריאה.</p>\n        <div class=\"ma-fsocial\">\n          <a href=\"https://www.facebook.com/p/%D7%9E%D7%90-%D7%AA-%D7%9E%D7%A8%D7%9B%D7%96-%D7%9C%D7%9E%D7%99%D7%93%D7%94-%D7%91%D7%94%D7%A0%D7%94%D7%9C%D7%AA-%D7%94%D7%93%D7%A8-%D7%A0%D7%96%D7%A8%D7%99%D7%AA-%D7%A8%D7%90%D7%95%D7%91%D7%9F-100088353079240/\" target=\"_blank\" rel=\"noopener\" aria-label=\"פייסבוק\"><span mbr-icon class=\"mbr-iconfont socicon-facebook socicon\"></span></a>\n          <a href=\"https://www.instagram.com/merkaz_lemida_a_t/\" target=\"_blank\" rel=\"noopener\" aria-label=\"אינסטגרם\"><span mbr-icon class=\"mbr-iconfont socicon-instagram socicon\"></span></a>\n          <a href=\"https://wa.me/972543982557\" target=\"_blank\" rel=\"noopener\" aria-label=\"וואטסאפ\"><span mbr-icon class=\"mbr-iconfont socicon-whatsapp socicon\"></span></a>\n        </div>\n      </div>\n      <div class=\"ma-fcol\">\n        <h3 class=\"ma-fhead\" mbr-text>ניווט</h3>\n        <ul><li><a href=\"index.html\">דף הבית</a></li><li><a href=\"workshops.html\">הסדנאות</a></li><li><a href=\"articles.html\">מאמרים</a></li><li><a href=\"index.html#faq\">שאלות נפוצות</a></li><li><a href=\"card.html\">כרטיס ביקור</a></li></ul>\n      </div>\n      <div class=\"ma-fcol\">\n        <h3 class=\"ma-fhead\" mbr-text>הסדנאות</h3>\n        <ul><li><a href=\"workshops.html#timeline3-g\">הכנה לכיתה א'</a></li><li><a href=\"workshops.html#timeline3-y\">מתמטיקה ושפה (ב'-ו')</a></li><li><a href=\"workshops.html#timeline3-15\">דיוק ושטף בקריאה (א'-ג')</a></li></ul>\n      </div>\n      <div class=\"ma-fcol\">\n        <h3 class=\"ma-fhead\" mbr-text>צרו קשר</h3>\n        <ul><li><a href=\"tel:+972543982557\" dir=\"ltr\">054-398-2557</a></li><li><a href=\"mailto:hadar30484@walla.com\">hadar30484@walla.com</a></li><li><span>מתנ\"ס הרוח היהודית, באר שבע</span></li></ul>\n        <a class=\"ma-fcta\" href=\"index.html#form02-9\">לשיחת ייעוץ</a>\n      </div>\n    </div>\n    <div class=\"ma-fbottom\">\n      <p class=\"ma-fcopy\" mbr-text>© כל הזכויות שמורות להדר נזרית-ראובן</p>\n      <p class=\"ma-flegal\"><a href=\"privacy.html\">מדיניות פרטיות</a> · <a href=\"terms.html\">תנאי שימוש</a> · <a href=\"accessibility.html\">הצהרת נגישות</a> · <a href=\"card.html\">כרטיס ביקור</a></p>\n    </div>\n  </div>\n  <div class=\"ma-fcredit\"><a href=\"https://thebwas.com\" target=\"_blank\" rel=\"noopener\">האתר נבנה על ידי עמית שכטר</a>, <a href=\"tel:+972537155757\" dir=\"ltr\">053-715-5757</a></div>\n</section>",
+          "_anchor": "ma-footer-2p",
+          "_isUserblock": true,
+          "_cid": "vlugJB6L55",
+          "_protectedParams": [],
+          "_global": true,
+          "_once": "footers",
+          "_params": {}
+        }
+      ]
+    },
+    "article-remedial-teaching-beer-sheva.html": {
+      "settings": {
+        "title": "הוראה מתקנת בבאר שבע: מה זה ובמה זה שונה משיעור פרטי | מא-ת",
+        "order": 12,
+        "meta_descr": "מה זו הוראה מתקנת (הוראה מותאמת), למי היא מתאימה, במה היא שונה משיעור פרטי ומאבחון, ומה לשאול לפני שבוחרים מורה בבאר שבע.",
+        "header_custom": "<!-- seo -->\n<link rel=\"canonical\" href=\"https://merkaz-lamida-a-t.com/article-remedial-teaching-beer-sheva.html\">\n<meta property=\"og:type\" content=\"article\">\n<meta property=\"og:locale\" content=\"he_IL\">\n<meta property=\"og:site_name\" content=\"מרכז למידה מא-ת\">\n<meta property=\"og:url\" content=\"https://merkaz-lamida-a-t.com/article-remedial-teaching-beer-sheva.html\">\n<meta property=\"og:title\" content=\"הוראה מתקנת בבאר שבע: מה זה ובמה זה שונה משיעור פרטי | מא-ת\">\n<meta property=\"og:description\" content=\"מה זו הוראה מתקנת (הוראה מותאמת), למי היא מתאימה, במה היא שונה משיעור פרטי ומאבחון, ומה לשאול לפני שבוחרים מורה בבאר שבע.\">\n<meta property=\"og:image\" content=\"https://merkaz-lamida-a-t.com/assets/images/og-remedial-teaching.jpg\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">\n<meta property=\"og:image:alt\" content=\"ילדים כותבים על לוחות מחיקים בשיעור חיזוק קריאה\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"Article\",\n      \"headline\": \"הוראה מתקנת בבאר שבע: מה זה, למי זה מתאים ובמה זה שונה משיעור פרטי\",\n      \"description\": \"מה זו הוראה מתקנת (הוראה מותאמת), למי היא מתאימה, במה היא שונה משיעור פרטי ומאבחון, ומה לשאול לפני שבוחרים מורה בבאר שבע.\",\n      \"datePublished\": \"2026-12-22\",\n      \"inLanguage\": \"he\",\n      \"url\": \"https://merkaz-lamida-a-t.com/article-remedial-teaching-beer-sheva.html\",\n      \"mainEntityOfPage\": \"https://merkaz-lamida-a-t.com/article-remedial-teaching-beer-sheva.html\",\n      \"image\": \"https://merkaz-lamida-a-t.com/assets/images/gallery-11.jpg\",\n      \"author\": {\n        \"@type\": \"Person\",\n        \"name\": \"הדר נזרית-ראובן\",\n        \"jobTitle\": \"מורה להוראה מתקנת\"\n      },\n      \"publisher\": {\n        \"@type\": \"Organization\",\n        \"name\": \"מרכז למידה מא-ת\",\n        \"logo\": {\n          \"@type\": \"ImageObject\",\n          \"url\": \"https://merkaz-lamida-a-t.com/assets/images/logo-211.jpg\"\n        }\n      }\n    },\n    {\n      \"@type\": \"BreadcrumbList\",\n      \"itemListElement\": [\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 1,\n          \"name\": \"דף הבית\",\n          \"item\": \"https://merkaz-lamida-a-t.com/\"\n        },\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 2,\n          \"name\": \"מאמרים\",\n          \"item\": \"https://merkaz-lamida-a-t.com/articles.html\"\n        },\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 3,\n          \"name\": \"הוראה מתקנת בבאר שבע\",\n          \"item\": \"https://merkaz-lamida-a-t.com/article-remedial-teaching-beer-sheva.html\"\n        }\n      ]\n    }\n  ]\n}\n</script>",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "_name": "ma-nav",
+          "_sourceTheme": "startm5",
+          "_styles": {
+            "position": "sticky",
+            "top": "0",
+            "z-index": "1030",
+            "direction": "rtl",
+            "padding": "0",
+            "background": "rgba(255, 255, 255, .9)",
+            "-webkit-backdrop-filter": "saturate(160%) blur(14px)",
+            "backdrop-filter": "saturate(160%) blur(14px)",
+            "border-bottom": "1px solid rgba(154, 130, 98, .18)",
+            "box-shadow": "0 10px 30px -24px rgba(58, 52, 28, .5)",
+            ".ma-toggle": {
+              "position": "absolute",
+              "opacity": "0",
+              "pointer-events": "none",
+              "width": "1px",
+              "height": "1px",
+              "display": "none"
+            },
+            ".ma-bar": {
+              "max-width": "1260px",
+              "margin": "0 auto",
+              "height": "80px",
+              "padding": "0 clamp(16px, 3vw, 36px)",
+              "display": "flex",
+              "align-items": "center",
+              "justify-content": "space-between",
+              "gap": "20px"
+            },
+            ".ma-logo": {
+              "display": "block",
+              "flex": "none"
+            },
+            ".ma-logo img": {
+              "height": "60px",
+              "width": "auto",
+              "display": "block",
+              "border-radius": "0 !important",
+              "mix-blend-mode": "multiply"
+            },
+            ".ma-links": {
+              "display": "flex",
+              "align-items": "center",
+              "gap": "2px",
+              "list-style": "none",
+              "margin": "0",
+              "padding": "0"
+            },
+            ".ma-links li": {
+              "position": "relative"
+            },
+            ".ma-link": {
+              "display": "block",
+              "padding": "9px 14px",
+              "border-radius": "999px",
+              "color": "@textColor !important",
+              "font-weight": "500",
+              "font-size": "1rem",
+              "text-decoration": "none !important",
+              "transition": "background .25s, color .25s"
+            },
+            ".ma-link:hover, .ma-link:focus-visible": {
+              "background": "rgba(183, 162, 132, .18)",
+              "color": "@mainColor !important"
+            },
+            ".ma-has-sub > .ma-link::after": {
+              "content": "''",
+              "display": "inline-block",
+              "width": "6px",
+              "height": "6px",
+              "margin-right": "8px",
+              "border-left": "2px solid currentColor",
+              "border-bottom": "2px solid currentColor",
+              "transform": "translateY(-3px) rotate(-45deg)"
+            },
+            ".ma-sub": {
+              "position": "absolute",
+              "top": "calc(100% + 8px)",
+              "right": "0",
+              "min-width": "250px",
+              "list-style": "none",
+              "margin": "0",
+              "padding": "10px",
+              "background": "#ffffff",
+              "border-radius": "18px",
+              "box-shadow": "0 24px 50px -24px rgba(58, 52, 28, .45)",
+              "border": "1px solid rgba(154, 130, 98, .15)",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "translateY(6px)",
+              "transition": "opacity .25s, transform .25s, visibility .25s"
+            },
+            ".ma-sub::before": {
+              "content": "''",
+              "position": "absolute",
+              "top": "-10px",
+              "right": "0",
+              "left": "0",
+              "height": "10px"
+            },
+            ".ma-has-sub:hover .ma-sub, .ma-has-sub:focus-within .ma-sub": {
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "none"
+            },
+            ".ma-sublink": {
+              "display": "block",
+              "padding": "10px 14px",
+              "border-radius": "12px",
+              "color": "@textColor !important",
+              "text-decoration": "none !important",
+              "font-size": ".97rem"
+            },
+            ".ma-sublink:hover": {
+              "background": "#f8f4ee",
+              "color": "@mainColor !important"
+            },
+            ".ma-actions": {
+              "display": "flex",
+              "align-items": "center",
+              "gap": "10px",
+              "flex": "none"
+            },
+            ".ma-phone": {
+              "display": "inline-flex",
+              "align-items": "center",
+              "gap": "8px",
+              "color": "@textColor !important",
+              "text-decoration": "none !important",
+              "font-weight": "500"
+            },
+            ".ma-phone .mbr-iconfont": {
+              "width": "40px",
+              "height": "40px",
+              "border-radius": "50%",
+              "display": "inline-flex",
+              "align-items": "center",
+              "justify-content": "center",
+              "background": "rgba(183, 162, 132, .18)",
+              "color": "@mainColor",
+              "font-size": "18px"
+            },
+            ".ma-cta": {
+              "display": "inline-flex",
+              "align-items": "center",
+              "padding": "11px 22px",
+              "border-radius": "999px",
+              "color": "#ffffff !important",
+              "font-weight": "600",
+              "text-decoration": "none !important",
+              "background": "linear-gradient(120deg, #8a7458, #b7a284)",
+              "box-shadow": "0 12px 24px -14px rgba(58, 52, 28, .7)",
+              "transition": "transform .25s, box-shadow .25s",
+              "white-space": "nowrap"
+            },
+            ".ma-cta:hover": {
+              "transform": "translateY(-2px)",
+              "box-shadow": "0 16px 28px -14px rgba(58, 52, 28, .75)"
+            },
+            ".ma-burger": {
+              "display": "none",
+              "width": "46px",
+              "height": "46px",
+              "border-radius": "50%",
+              "margin": "0",
+              "cursor": "pointer",
+              "background": "rgba(183, 162, 132, .18)",
+              "position": "relative"
+            },
+            ".ma-burger span": {
+              "position": "absolute",
+              "right": "13px",
+              "left": "13px",
+              "height": "2px",
+              "border-radius": "2px",
+              "background": "@textColor",
+              "transition": "transform .3s, opacity .3s, top .3s"
+            },
+            ".ma-burger span:nth-child(1)": {
+              "top": "16px"
+            },
+            ".ma-burger span:nth-child(2)": {
+              "top": "22px"
+            },
+            ".ma-burger span:nth-child(3)": {
+              "top": "28px"
+            },
+            ".ma-toggle:checked ~ .ma-bar .ma-burger span:nth-child(1)": {
+              "top": "22px",
+              "transform": "rotate(45deg)"
+            },
+            ".ma-toggle:checked ~ .ma-bar .ma-burger span:nth-child(2)": {
+              "opacity": "0"
+            },
+            ".ma-toggle:checked ~ .ma-bar .ma-burger span:nth-child(3)": {
+              "top": "22px",
+              "transform": "rotate(-45deg)"
+            },
+            ".ma-toggle:focus-visible ~ .ma-bar .ma-burger": {
+              "outline": "3px solid @mainColor",
+              "outline-offset": "2px"
+            },
+            ".ma-panel": {
+              "display": "none"
+            },
+            "@media (max-width: 1100px)": {
+              ".ma-phone-num": {
+                "display": "none"
+              }
+            },
+            "@media (max-width: 991px)": {
+              ".ma-menu": {
+                "display": "none"
+              },
+              ".ma-burger": {
+                "display": "block"
+              },
+              ".ma-bar": {
+                "height": "68px"
+              },
+              ".ma-logo img": {
+                "height": "48px"
+              },
+              ".ma-actions .ma-cta": {
+                "display": "none"
+              },
+              ".ma-panel": {
+                "display": "flex",
+                "flex-direction": "column",
+                "justify-content": "space-between",
+                "position": "fixed",
+                "top": "68px",
+                "right": "0",
+                "left": "0",
+                "height": "calc(100vh - 68px)",
+                "overflow-y": "auto",
+                "padding": "18px 22px 28px",
+                "background": "#f8f4ee",
+                "opacity": "0",
+                "visibility": "hidden",
+                "transform": "translateY(-8px)",
+                "transition": "opacity .3s, transform .3s, visibility .3s"
+              },
+              ".ma-toggle:checked ~ .ma-panel": {
+                "opacity": "1",
+                "visibility": "visible",
+                "transform": "none"
+              },
+              ".ma-plinks": {
+                "list-style": "none",
+                "margin": "0",
+                "padding": "0"
+              },
+              ".ma-plinks > li": {
+                "border-bottom": "1px solid rgba(154, 130, 98, .2)"
+              },
+              ".ma-plinks .ma-link": {
+                "font-size": "1.35rem",
+                "padding": "14px 4px",
+                "border-radius": "0",
+                "background": "none !important"
+              },
+              ".ma-plinks .ma-sub": {
+                "position": "static",
+                "opacity": "1",
+                "visibility": "visible",
+                "transform": "none",
+                "box-shadow": "none",
+                "border": "0",
+                "background": "transparent",
+                "padding": "0 14px 10px",
+                "min-width": "0"
+              },
+              ".ma-plinks .ma-has-sub > .ma-link::after": {
+                "display": "none"
+              },
+              ".ma-pfoot": {
+                "display": "flex",
+                "flex-direction": "column",
+                "gap": "12px",
+                "padding-top": "22px"
+              },
+              ".ma-pfoot .ma-cta": {
+                "justify-content": "center",
+                "padding": "15px"
+              },
+              ".ma-pphone": {
+                "text-align": "center",
+                "color": "@textColor !important",
+                "font-size": "1.1rem",
+                "text-decoration": "none !important"
+              },
+              "-webkit-backdrop-filter": "none",
+              "backdrop-filter": "none",
+              "background": "#ffffff",
+              "overflow": "visible",
+              ".ma-toggle": {
+                "display": "block"
+              }
+            }
+          },
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"ma-nav\" group=\"Custom\" global once=\"menu\" always-top not-draggable>\n  <mbr-parameters>\n    <header>Colors</header>\n    <input type=\"color\" title=\"Main\" name=\"mainColor\" value=\"#5e4b30\">\n    <input type=\"color\" title=\"Text\" name=\"textColor\" value=\"#3a341c\">\n  </mbr-parameters>\n  <input type=\"checkbox\" id=\"maNavToggle\" class=\"ma-toggle\" aria-label=\"פתיחת התפריט\">\n  <div class=\"ma-bar\">\n    <a class=\"ma-logo\" href=\"index.html\" aria-label=\"מרכז למידה מא-ת – דף הבית\"><img src=\"@PROJECT_PATH@/assets/images/logo-card.jpg\" alt=\"מא' ועד ת' – הדר נזרית-ראובן\" width=\"680\" height=\"430\"></a>\n    <nav class=\"ma-menu\" aria-label=\"תפריט ראשי\"><ul class=\"ma-links\"><li class=\"ma-has-sub\"><a class=\"ma-link\" href=\"workshops.html\" mbr-text>הסדנאות</a><ul class=\"ma-sub\"><li><a class=\"ma-sublink\" href=\"workshops.html#timeline3-g\" mbr-text>הכנה לכיתה א'</a></li><li><a class=\"ma-sublink\" href=\"workshops.html#timeline3-y\" mbr-text>מתמטיקה ושפה (ב'-ו')</a></li><li><a class=\"ma-sublink\" href=\"workshops.html#timeline3-15\" mbr-text>דיוק ושטף בקריאה (א'-ג')</a></li><li><a class=\"ma-sublink\" href=\"workshops.html\" mbr-text>כל הסדנאות</a></li></ul></li><li><a class=\"ma-link\" href=\"index.html#slider01-1s\" mbr-text>ערכת ההכנה</a></li><li><a class=\"ma-link\" href=\"index.html#people03-k\" mbr-text>אודות</a></li><li><a class=\"ma-link\" href=\"articles.html\" mbr-text>מאמרים</a></li><li><a class=\"ma-link\" href=\"index.html#faq\" mbr-text>שאלות נפוצות</a></li><li><a class=\"ma-link\" href=\"index.html#contacts3-s\" mbr-text>צור קשר</a></li></ul></nav>\n    <div class=\"ma-actions\">\n      <a class=\"ma-phone\" href=\"tel:+972543982557\" aria-label=\"התקשרו 054-398-2557\"><span mbr-icon class=\"mbr-iconfont mobi-mbri-phone mobi-mbri\"></span><span class=\"ma-phone-num\" dir=\"ltr\">054-398-2557</span></a>\n      <a class=\"ma-cta\" href=\"index.html#form02-9\" mbr-text>לשיחת ייעוץ</a>\n      <label for=\"maNavToggle\" class=\"ma-burger\" aria-hidden=\"true\"><span></span><span></span><span></span></label>\n    </div>\n  </div>\n  <div class=\"ma-panel\">\n    <ul class=\"ma-plinks\"><li class=\"ma-has-sub\"><a class=\"ma-link\" href=\"workshops.html\" mbr-text>הסדנאות</a><ul class=\"ma-sub\"><li><a class=\"ma-sublink\" href=\"workshops.html#timeline3-g\" mbr-text>הכנה לכיתה א'</a></li><li><a class=\"ma-sublink\" href=\"workshops.html#timeline3-y\" mbr-text>מתמטיקה ושפה (ב'-ו')</a></li><li><a class=\"ma-sublink\" href=\"workshops.html#timeline3-15\" mbr-text>דיוק ושטף בקריאה (א'-ג')</a></li><li><a class=\"ma-sublink\" href=\"workshops.html\" mbr-text>כל הסדנאות</a></li></ul></li><li><a class=\"ma-link\" href=\"index.html#slider01-1s\" mbr-text>ערכת ההכנה</a></li><li><a class=\"ma-link\" href=\"index.html#people03-k\" mbr-text>אודות</a></li><li><a class=\"ma-link\" href=\"articles.html\" mbr-text>מאמרים</a></li><li><a class=\"ma-link\" href=\"index.html#faq\" mbr-text>שאלות נפוצות</a></li><li><a class=\"ma-link\" href=\"index.html#contacts3-s\" mbr-text>צור קשר</a></li></ul>\n    <div class=\"ma-pfoot\"><a class=\"ma-cta\" href=\"index.html#form02-9\">לשיחת ייעוץ</a><a class=\"ma-pphone\" href=\"tel:+972543982557\" dir=\"ltr\">054-398-2557</a></div>\n  </div>\n</section>",
+          "_anchor": "ma-nav-2o",
+          "_isUserblock": true,
+          "_cid": "vRGkt8Mdn0",
+          "_protectedParams": [],
+          "_global": true,
+          "_once": "menu",
+          "_params": {}
+        },
+        {
+          "_name": "ma-article",
+          "_sourceTheme": "startm5",
+          "_styles": {
+            "padding-top": "(@paddingTop * 1rem)",
+            "padding-bottom": "(@paddingBottom * 1rem)",
+            "background-color": "@bgColor",
+            "direction": "rtl",
+            "color": "@textColor",
+            ".ma-wrap": {
+              "max-width": "780px",
+              "margin": "0 auto"
+            },
+            ".ma-crumbs": {
+              "display": "flex",
+              "flex-wrap": "wrap",
+              "gap": "8px",
+              "font-size": "1rem",
+              "color": "#5e4b30",
+              "margin-bottom": "1.5rem"
+            },
+            ".ma-crumbs a": {
+              "color": "@mainColor",
+              "text-decoration": "none"
+            },
+            ".ma-crumbs a:hover": {
+              "text-decoration": "underline"
+            },
+            ".ma-tag": {
+              "display": "inline-block",
+              "background": "rgba(183, 162, 132, .18)",
+              "color": "#5e4b30",
+              "border-radius": "999px",
+              "padding": "4px 14px",
+              "font-size": ".95rem",
+              "font-weight": "700",
+              "margin-bottom": "1rem"
+            },
+            ".ma-art-title": {
+              "color": "@textColor",
+              "margin-bottom": "1rem",
+              "line-height": "1.2"
+            },
+            ".ma-lead": {
+              "color": "#5b5446",
+              "margin-bottom": "1rem",
+              "line-height": "1.6"
+            },
+            ".ma-byline": {
+              "color": "#5e4b30",
+              "font-size": "1rem",
+              "margin": "0"
+            },
+            ".ma-hero": {
+              "margin": "2.5rem 0",
+              "border-radius": "26px",
+              "overflow": "hidden",
+              "box-shadow": "0 24px 50px -28px rgba(58, 52, 28, .45)"
+            },
+            ".ma-hero img": {
+              "display": "block",
+              "width": "100%",
+              "height": "auto",
+              "max-height": "520px",
+              "object-fit": "cover",
+              "border-radius": "0"
+            },
+            ".ma-content h2": {
+              "color": "@textColor",
+              "margin": "2.5rem 0 1rem",
+              "padding-right": "14px",
+              "border-right": "4px solid @mainColor"
+            },
+            ".ma-content p": {
+              "color": "#3f3a2c",
+              "line-height": "1.85",
+              "margin-bottom": "1.1rem"
+            },
+            ".ma-content ul": {
+              "margin": "0 0 1.4rem",
+              "padding-right": "1.25rem",
+              "padding-left": "0"
+            },
+            ".ma-content li": {
+              "color": "#3f3a2c",
+              "line-height": "1.8",
+              "margin-bottom": ".5rem"
+            },
+            ".ma-content li::marker": {
+              "color": "@mainColor"
+            },
+            ".ma-cta": {
+              "margin-top": "3rem",
+              "padding": "32px 28px",
+              "border-radius": "24px",
+              "background": "@mainColor",
+              "color": "#ffffff",
+              "text-align": "center"
+            },
+            ".ma-cta-title": {
+              "color": "#ffffff",
+              "margin-bottom": ".5rem"
+            },
+            ".ma-cta-text": {
+              "color": "#ffffff",
+              "opacity": ".92",
+              "margin-bottom": "0"
+            },
+            ".ma-cta .mbr-section-btn": {
+              "margin-top": "1.25rem"
+            },
+            ".ma-cta .btn-white": {
+              "color": "#3a341c !important"
+            },
+            ".ma-related": {
+              "margin-top": "3.5rem"
+            },
+            ".ma-related-title": {
+              "color": "@textColor",
+              "margin-bottom": "1.25rem"
+            },
+            ".ma-related-grid": {
+              "display": "grid",
+              "grid-template-columns": "1fr",
+              "gap": "16px"
+            },
+            "@media (min-width: 768px)": {
+              ".ma-related-grid": {
+                "grid-template-columns": "1fr 1fr"
+              }
+            },
+            ".ma-related-card": {
+              "display": "flex",
+              "gap": "14px",
+              "align-items": "center",
+              "padding": "12px",
+              "background": "#ffffff",
+              "border-radius": "18px",
+              "text-decoration": "none",
+              "box-shadow": "0 12px 30px -22px rgba(58, 52, 28, .4)",
+              "transition": "transform .3s ease"
+            },
+            ".ma-related-card:hover": {
+              "transform": "translateY(-4px)"
+            },
+            ".ma-related-card img": {
+              "width": "84px",
+              "height": "84px",
+              "object-fit": "cover",
+              "border-radius": "14px",
+              "flex": "none"
+            },
+            ".ma-related-card span": {
+              "color": "@textColor",
+              "font-weight": "700",
+              "line-height": "1.4",
+              "font-size": "1.05rem"
+            },
+            ".ma-content a": {
+              "color": "@mainColor",
+              "text-decoration": "underline"
+            },
+            ".ma-content h3": {
+              "color": "@textColor",
+              "margin": "1.5rem 0 .4rem",
+              "font-size": "1.2rem"
+            },
+            ".ma-content a[href^=\"tel\"]": {
+              "white-space": "nowrap"
+            }
+          },
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"ma-article\" group=\"Custom\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"12\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"12\" step=\"1\" value=\"6\">\n    <header>Colors</header>\n    <input type=\"color\" title=\"Main\" name=\"mainColor\" value=\"#5e4b30\">\n    <input type=\"color\" title=\"Text\" name=\"textColor\" value=\"#3a341c\">\n    <input type=\"color\" title=\"Background\" name=\"bgColor\" value=\"#ffffff\">\n  </mbr-parameters>\n  <div class=\"container\">\n    <div class=\"ma-wrap\">\n      <nav class=\"ma-crumbs\" aria-label=\"מיקום בעמוד\"><a href=\"index.html\">דף הבית</a><span aria-hidden=\"true\">/</span><a href=\"articles.html\">מאמרים</a></nav>\n      <span class=\"ma-tag\" mbr-text data-app-selector=\".ma-tag\">הוראה מתקנת</span>\n      <h1 class=\"ma-art-title mbr-fonts-style\" mbr-theme-style=\"display-2\" mbr-text data-app-selector=\".ma-art-title\"><strong>הוראה מתקנת בבאר שבע: מה זה, למי זה מתאים ובמה זה שונה משיעור פרטי</strong></h1>\n      <p class=\"ma-lead mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-lead\">הוראה מתקנת, שנקראת היום גם הוראה מותאמת, היא למידה שחוזרת אל המיומנויות הבסיסיות שהילד מתקשה בהן, כמו קריאה, כתיבה או חשבון, ובונה אותן מחדש בקצב שלו. היא לא חוזרת על שיעורי הבית ולא מכינה למבחן של מחר. היא מתאימה לילדים שמשקיעים, ובכל זאת מרגישים שהם נשארים מאחור.</p>\n      <p class=\"ma-byline\" mbr-text data-app-selector=\".ma-byline\">מאת הדר נזרית-ראובן, מורה להוראה מתקנת · מרכז למידה מא-ת, באר שבע</p>\n      <figure class=\"ma-hero\"><img src=\"@PROJECT_PATH@/assets/images/gallery-11.jpg\" alt=\"ילדים כותבים על לוחות מחיקים בשיעור חיזוק קריאה\"></figure>\n      <div class=\"ma-content\">\n      <h2 class=\"mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-content h2\"><strong>מה זה בעצם הוראה מתקנת</strong></h2>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">לפי ההגדרה שמופיעה ב<a href=\"https://www.kolzchut.org.il/he/הוראה_מותאמת_%28הוראה_מתקנת%29\" target=\"_blank\" rel=\"noopener\">דף על הוראה מותאמת באתר כל זכות</a>, מדובר בהוראה שמכוונת לקשיים הלימודיים של התלמיד, ובמקביל מתחשבת גם בצד הרגשי והחברתי שלו. היא נעשית ביחידני או בקבוצות קטנות מאוד, של 2-3 ילדים, ומתמקדת בדיוק במקום שבו הילד נתקע.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">יש עוד נקודה שכדאי שתדעו מההתחלה: הוראה מתקנת לא \"מרפאה\" לקות למידה. מה שהיא כן עושה זה לעזור לילד להתקדם, לצמצם פערים ולהתקרב לקצב של הכיתה. זו ציפייה כנה, וטוב להתחיל איתה.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">ב<a href=\"index.html\">מרכז הלמידה מא-ת</a> בבאר שבע הלמידה מתקיימת בקבוצות קטנות במתנ\"ס הרוח היהודית, ולכל תלמיד נבנית תוכנית אישית. את התוכנית בונה <a href=\"index.html#people03-k\">הדר נזרית-ראובן</a>, בעלת תואר ראשון בחינוך מיוחד ו-15 שנות ניסיון בהוראה מתקנת.</p>\n      <h2 class=\"mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-content h2\"><strong>שיעור פרטי, הוראה מתקנת ואבחון: שלושה דברים שונים</strong></h2>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">הורים רבים מתבלבלים בין השלושה, וזה מובן. הם נשמעים קרובים, אבל כל אחד עונה על שאלה אחרת.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\"><strong>שיעור פרטי</strong> שואל \"מה צריך ללמוד עכשיו?\". המורה עובר עם הילד על הפרק, על דף העבודה, על החומר למבחן. זה מצוין כשהבסיס יציב והילד פשוט פספס משהו או צריך עוד תרגול.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\"><strong>הוראה מתקנת</strong> שואלת \"למה זה לא מצליח?\". נניח שילד נכשל במבחן בשברים. שיעור פרטי יחזור על שברים. מורה להוראה מתקנת תבדוק קודם אם לוח הכפל יושב טוב, אם יש הבנה של מה זה חצי ורבע, ואם הילד בכלל מבין את השאלה הכתובה. לפעמים הקושי האמיתי נמצא שתי קומות מתחת. על <a href=\"article-math-difficulties.html\">קשיים בחשבון ואיך הם נראים בבית</a> יש מאמר נפרד.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\"><strong>אבחון</strong> שואל \"מה עומד מאחורי הקושי?\". הוא נעשה על ידי אנשי מקצוע שמוסמכים לכך, ונותן שם לקושי והמלצות. הדר לא מאבחנת ולא נותנת טיפול רפואי. היא מלמדת. אם עולה חשד ללקות, כדאי להכיר את ההסבר ב<a href=\"https://www.kolzchut.org.il/he/לקויות_למידה\" target=\"_blank\" rel=\"noopener\">פורטל לקויות למידה של כל זכות</a>: מדובר בקשת רחבה של לקויות על רקע נוירולוגי, שבהן הקושי בלמידה לא תואם את היכולות של האדם בתחומים אחרים.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">אבחון יכול לכוון את ההוראה, וההוראה עצמה יכולה לפעמים להראות אם כדאי לשקול אבחון. אחד לא מחליף את השני.</p>\n      <h2 class=\"mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-content h2\"><strong>סימנים שכדאי לשים לב אליהם</strong></h2>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">אין רשימה שמתאימה לכל ילד, אבל יש כמה דברים שחוזרים אצל הרבה ילדים:</p>\n      <ul class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\">\n        <li mbr-text data-app-selector=\".ma-content li\">הילד קורא לאט מאוד, מנחש מילים לפי האות הראשונה או מדלג על שורות. על <a href=\"article-reading-fluency.html\">שטף בקריאה ולמה הוא כל כך משפיע</a> כדאי לקרוא בנפרד.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">בעל פה הוא חד ומבין, אבל בכתב משהו \"נתקע\".</li>\n        <li mbr-text data-app-selector=\".ma-content li\">הוא עדיין סופר על האצבעות תרגילים שחבריו כבר יודעים בעל פה.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">שיעורי הבית לוקחים שעות, ונגמרים בבכי או בוויכוח.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">הוא אומר \"אני טיפש\" או \"אני לא טוב בזה\".</li>\n        <li mbr-text data-app-selector=\".ma-content li\">המורה מספרת שהוא \"מתאמץ אבל לא מתקדם\".</li>\n      </ul>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">יש גם צמתים שבהם פערים קטנים פתאום מתגלים. אחד מהם הוא <a href=\"article-first-grade.html\">המעבר לכיתה א׳</a>, שבו נכנסות בבת אחת קריאה, כתיבה וישיבה ממושכת. צומת נוסף הוא <a href=\"article-middle-school.html\">המעבר לחטיבת הביניים</a>, שבו כמות החומר והעצמאות הנדרשת גדלות מאוד.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">למי שרוצה להעמיק, משרד החינוך פרסם את <a href=\"https://meyda.education.gov.il/files/shefi/liikoheylemida/Melakuiot_lelemida/Zeyda_Laderech.pdf\" target=\"_blank\" rel=\"noopener\">החוברת \"צידה לדרך\" על לקויות למידה</a>, ויש גם <a href=\"articles.html\">מאמרים נוספים להורים</a> באתר.</p>\n      <h2 class=\"mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-content h2\"><strong>איך נראה התהליך</strong></h2>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">הכול מתחיל בשיחה. אתם מספרים מה אתם רואים בבית ומה שמעתם מבית הספר, ומשם מבינים יחד איפה הילד נמצא היום. זו לא בדיקה ולא אבחון, אלא היכרות.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">אחרי ההיכרות נבנית תוכנית אישית: מה המטרות, מאיזו נקודה מתחילים ומה העדיפות. גם כשהלמידה מתקיימת בקבוצה קטנה, לכל ילד יש את המסלול שלו.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">את המסגרות השונות אפשר לראות בעמוד <a href=\"workshops.html\">כל הסדנאות</a>. לקטנים יש <a href=\"workshops.html#timeline3-g\">סדנת הכנה לכיתה א׳</a>. לילדים בכיתות ב׳-ו׳ יש <a href=\"workshops.html#timeline3-y\">סדנת מתמטיקה ושפה</a>. מי שמתקשה בקריאה בכיתות א׳-ג׳ יכול להצטרף ל<a href=\"workshops.html#timeline3-15\">סדנת דיוק ושטף בקריאה</a>.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">התרגול לא נגמר כשיוצאים מהמתנ\"ס. להורים של ילדי הגן יש גם <a href=\"index.html#features6-4\">ערכת הכנה לכיתה א׳ לתרגול בבית</a>, כדי שהלמידה תמשיך ברגעים רגועים ונעימים בסלון.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">ואם מעניין אתכם לשמוע איך זה נראה מהצד השני, אפשר לקרוא <a href=\"workshops.html#testimonials2-1v\">מה הורים כתבו</a>.</p>\n      <h2 class=\"mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-content h2\"><strong>מה לשאול לפני שבוחרים מורה להוראה מתקנת</strong></h2>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">בבאר שבע יש לא מעט אפשרויות, וזה טוב. הנה כמה שאלות שיעזרו לכם לבחור בשקט:</p>\n      <ul class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\">\n        <li mbr-text data-app-selector=\".ma-content li\"><strong>מה ההכשרה והניסיון?</strong> האם יש רקע בחינוך מיוחד או בהוראה מתקנת, ולא רק ידע במקצוע.</li>\n        <li mbr-text data-app-selector=\".ma-content li\"><strong>כמה ילדים בקבוצה?</strong> קבוצה קטנה מאפשרת תשומת לב אישית.</li>\n        <li mbr-text data-app-selector=\".ma-content li\"><strong>האם יש תוכנית כתובה לילד?</strong> ומה בדיוק המטרות שלה.</li>\n        <li mbr-text data-app-selector=\".ma-content li\"><strong>איך תדעו שיש התקדמות?</strong> ובאיזה אופן תקבלו עדכונים.</li>\n        <li mbr-text data-app-selector=\".ma-content li\"><strong>האם יש קשר עם בית הספר?</strong> תיאום עם המחנכת יכול לעזור מאוד.</li>\n        <li mbr-text data-app-selector=\".ma-content li\"><strong>מה המורה לא עושה?</strong> תשובה כנה, למשל \"אני לא מאבחנת\", היא סימן טוב.</li>\n      </ul>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">על חלק מהשאלות האלה יש תשובות ב<a href=\"index.html#faq\">שאלות שהורים שואלים</a>. את השאר אפשר לשאול את הדר ישירות, ו<a href=\"index.html#contacts3-s\">פרטי הקשר</a> מופיעים באתר.</p>\n      <h2 class=\"mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-content h2\"><strong>מה אפשר לבקש מבית הספר, ומה זו ועדת זכאות ואפיון</strong></h2>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">לא כל העבודה צריכה לקרות מחוץ לבית הספר. כדאי לבקש פגישה עם המחנכת, ולפעמים גם עם היועצת, לשאול אילו תמיכות קיימות בבית הספר עצמו ולבקש שיעדכנו אתכם על מה שהם רואים. כשהבית, בית הספר והמורה המתקנת מדברים באותה שפה, לילד קל יותר.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">כשהקושי משמעותי יותר, יש מסלול רשמי. <a href=\"https://www.kolzchut.org.il/he/ועדת_זכאות_ואפיון\" target=\"_blank\" rel=\"noopener\">ועדת זכאות ואפיון</a> פועלת מכוח <a href=\"https://he.wikisource.org/wiki/חוק_חינוך_מיוחד\" target=\"_blank\" rel=\"noopener\">חוק חינוך מיוחד</a>. היא קובעת אם תלמיד זכאי לשירותי חינוך מיוחדים, ומה היקף סל השירותים שיקבל לפי רמת התפקוד שלו.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">כמה דברים כדאי לדעת בקצרה:</p>\n      <ul class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\">\n        <li mbr-text data-app-selector=\".ma-content li\">גם הורים יכולים להפנות את הילד לוועדה, בבקשה כתובה ליו\"ר הוועדה.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">המועד האחרון להפניה הוא 31 במרס, ויש מקרים שבהם אפשר לפנות גם אחר כך.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">חובה להזמין את ההורים ואת הילד, ואתם רשאים להשמיע את דבריכם ולהגיש מסמכים וחוות דעת.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">ההורים בוחרים את סוג המסגרת: כיתה רגילה, כיתה בחינוך הרגיל שניתנים בה שירותי חינוך מיוחדים, או מוסד שניתנים בו שירותי חינוך מיוחדים.</li>\n        <li mbr-text data-app-selector=\".ma-content li\">על החלטת הוועדה אפשר להגיש השגה תוך 21 יום מיום קבלתה.</li>\n      </ul>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">המידע כאן כללי. לפני שמגישים בקשה, כדאי לבדוק את המועדים והתנאים העדכניים מול בית הספר או הרשות.</p>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">אם אתם מתלבטים אם זה הזמן להתחיל, אפשר פשוט לדבר. שיחת ייעוץ עם הדר היא דרך רגועה להבין מה הילד צריך ואם המסגרת מתאימה לו. אפשר להתקשר ל-<a href=\"tel:+972543982557\">054-398-2557</a> או להשאיר פרטים ב<a href=\"index.html#form02-9\">טופס באתר</a>, והדר תחזור אליכם. אם יש בבית הורה נוסף שמתלבט איתכם, אפשר לשלוח לו את <a href=\"card.html\">כרטיס הביקור של הדר</a>.</p>\n      <h2 class=\"mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-content h2\"><strong>שאלות נפוצות</strong></h2>\n      <h3 class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content h3\"><strong>האם צריך אבחון כדי להתחיל הוראה מתקנת?</strong></h3>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">לא בהכרח. אפשר להתחיל מתוך קושי שאתם רואים. אם יש אבחון, הוא יכול לעזור לכוון את התוכנית.</p>\n      <h3 class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content h3\"><strong>במה הוראה מתקנת שונה משיעור פרטי?</strong></h3>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">שיעור פרטי מתמקד בחומר הנוכחי. הוראה מתקנת מחפשת את המיומנות הבסיסית שחסרה, ובונה אותה מחדש.</p>\n      <h3 class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content h3\"><strong>האם הדר מאבחנת לקויות למידה?</strong></h3>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">לא. הדר מלמדת ובונה תוכנית אישית, ואינה מאבחנת ואינה נותנת טיפול רפואי.</p>\n      <h3 class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content h3\"><strong>איפה מתקיימת הלמידה?</strong></h3>\n      <p class=\"mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-content p\">בקבוצות קטנות במתנ\"ס הרוח היהודית בבאר שבע.</p>\n      </div>\n      <div class=\"ma-cta\">\n        <h2 class=\"ma-cta-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-cta-title\"><strong>מתלבטים אם זה הזמן להתחיל?</strong></h2>\n        <p class=\"ma-cta-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-text data-app-selector=\".ma-cta-text\">השאירו פרטים באתר או התקשרו ל-054-398-2557. נשמח לשמוע מה קורה, לענות על כל שאלה ולבדוק יחד איזו קבוצה מתאימה.</p>\n        <div class=\"mbr-section-btn\" mbr-buttons mbr-theme-style=\"display-7\" data-toolbar=\"-mbrBtnMove\"><a class=\"btn btn-white\" href=\"tel:+972543982557\" data-app-placeholder=\"Type Text\">054-398-2557</a> <a class=\"btn btn-white-outline\" href=\"index.html#form02-9\" data-app-placeholder=\"Type Text\">השאירו פרטים</a></div>\n      </div>\n      <div class=\"ma-related\">\n        <h2 class=\"ma-related-title mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-text data-app-selector=\".ma-related-title\"><strong>מאמרים נוספים</strong></h2>\n        <div class=\"ma-related-grid\">\n        <a class=\"ma-related-card\" href=\"article-homework-without-fights.html\"><img src=\"@PROJECT_PATH@/assets/images/gallery-14.jpg\" alt=\"ילד כותב בעיפרון בחוברת עבודה ליד שולחן\" loading=\"lazy\"><span mbr-text data-app-selector=\".ma-related-card span\">שיעורי בית בלי מלחמות</span></a>\n        <a class=\"ma-related-card\" href=\"article-reading-fluency.html\"><img src=\"@PROJECT_PATH@/assets/images/service-reading-fluency.jpg\" alt=\"מורה מלמדת קריאה בקבוצה קטנה, דיוק ושטף בקריאה לכיתות א'-ג'\" loading=\"lazy\"><span mbr-text data-app-selector=\".ma-related-card span\">דיוק ושטף בקריאה ואסטרטגיות למידה</span></a>\n        </div>\n        <div class=\"mbr-section-btn\" mbr-buttons mbr-theme-style=\"display-7\" data-toolbar=\"-mbrBtnMove\"><a class=\"btn btn-primary-outline\" href=\"articles.html\" data-app-placeholder=\"Type Text\">לכל המאמרים</a></div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_anchor": "ma-article-3b",
+          "_isUserblock": true,
+          "_cid": "vRt4mZ8pXe",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
